@@ -18,7 +18,7 @@ const listAll = q => root + 'pages/products.html#q=' + encodeURIComponent(q);
 const suggest = () => {
   const q = find.value.trim(), got = q ? lookup(q) : [];
   hits.replaceChildren(...got.slice(0, 6).map(p => line(root + 'products/' + p[0] + '.html', p[1], p[2])));
-  if (got.length > 6) hits.append(line(listAll(q), `See all ${got.length} matches`, ''));
+  if (got.length > 6) hits.append(line(listAll(q), 'See all matches', ''));
   if (q && !got.length) hits.append(line(root + 'pages/contact.html', 'No match found', 'Ask us, we may still be able to get it'));
   hits.hidden = !q;
 };
@@ -45,7 +45,7 @@ if (text) {
         && (!brand.value || d.brand === brand.value) && (!hp.value || (p && p[0] <= hi && p[1] >= lo)));
       c.hidden = !ok; n += ok;
     });
-    $('.status span').textContent = n + (n === 1 ? ' product' : ' products');
+    $('.status span').textContent = n && n < cards.length ? 'Products that match' : '';
     clear.hidden = n === cards.length; $('.shop .empty').hidden = n > 0;
   };
   const fromHash = () => { const v = location.hash.slice(1); if (v.startsWith('q=')) { $('.filters').reset(); text.value = decodeURIComponent(v.slice(2)); } else if ([...job.options].some(o => o.value && o.value === v)) { job.value = v; } run(); };

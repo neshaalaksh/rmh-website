@@ -135,7 +135,7 @@ MAKERS = [("Kirloskar", "Pumps, diesel engines, generators and K-Oil, for farms,
 def tile(s, c):
     n = sum(p["category"] == s for p in PRODUCTS.values())
     groups = "".join(f'<li><a href="pages/{s}.html#{slug(g)}">{g}</a></li>' for g in c["groups"]) if len(c["groups"]) > 1 else f'<li>{HOME_LINE[s]}</li>'
-    return f'<li><a class="face" href="pages/{s}.html">{stand(HOME_PICTURE.get(s, c["image"]))}<h3>{c["title"]}<span>{n}</span></h3></a><ul>{groups}</ul></li>'
+    return f'<li><a class="face" href="pages/{s}.html">{stand(HOME_PICTURE.get(s, c["image"]))}<h3>{c["title"]}</h3></a><ul>{groups}</ul></li>'
 HOME_PICTURE = {"honda-products": "fj500.webp"}  # the quiet generator already appears under common jobs
 HOME_LINE = {"industrial-engines": "Air-cooled diesel, 12 to 32 HP", "diesel-generators": "Portable and stationary, 2.1 to 50 kW", "oil": "Engine, gear, axle and hydraulic oils"}
 ranges = "".join(tile(s, c) for s, c in CATS.items())
@@ -146,7 +146,7 @@ page("index.html", "RMH Corporation Agencies | Pumps, engines and generators in 
 f"""<section class="hero">{img("", "steel.webp", "Close view of a diesel engine", True)}<div><h1>Pumps, engines and generators, since 1942.</h1>
 <p>Authorised dealer for Kirloskar, Honda and Eicher in Tiruchirappalli.</p>
 <a class="btn" href="pages/products.html">See all products</a></div></section>
-<section class="sec"><div class="top-line"><h2>What we supply</h2><a class="more" href="pages/products.html">See all {len(PRODUCTS)} products</a></div><ul class="ranges">{ranges}</ul></section>
+<section class="sec"><div class="top-line"><h2>What we supply</h2><a class="more" href="pages/products.html">See all products</a></div><ul class="ranges">{ranges}</ul></section>
 <section class="sec"><h2>Common jobs, and where to start</h2><ul class="starts">{starts}</ul></section>
 <section class="sec" id="about"><h2>We have supplied Tiruchirappalli's farms, homes, builders and factories since 1942.</h2><ul class="makers">{makers}</ul>
 <p class="promise">We are an authorised dealer for every brand we carry. Equipment comes through the manufacturers, delivery is planned around your work, and we help with service and paperwork after the sale.</p></section>
@@ -155,14 +155,14 @@ f"""<section class="hero">{img("", "steel.webp", "Close view of a diesel engine"
 # ---------- All products ----------
 R = "../"
 opt = lambda pairs: "".join(f'<option value="{v}">{t}</option>' for v, t in pairs)
-page("pages/products.html", f"All products | {SITE['name']}", f"All {len(PRODUCTS)} pumps, engines, generators, tillers, brush cutters and oils from {SITE['name']}, Tiruchirappalli.",
+page("pages/products.html", f"All products | {SITE['name']}", f"Pumps, engines, generators, tillers, brush cutters and oils from {SITE['name']}, Tiruchirappalli.",
 f"""<section class="shop"><h1>All products</h1>
 <form class="filters" role="search"><div><label for="s-text">Search</label><input id="s-text" type="search" placeholder="Model, brand or use" autocomplete="off"></div>
 <div><label for="s-job">Job</label><select id="s-job"><option value="">Any job</option>{opt((j, n[0]) for j, n in NEEDS.items())}</select></div>
 <div><label for="s-cat">Range</label><select id="s-cat"><option value="">All ranges</option>{opt((s, c["title"]) for s, c in CATS.items())}</select></div>
 <div><label for="s-brand">Brand</label><select id="s-brand"><option value="">All brands</option>{opt((b, b) for b in ["Kirloskar", "Honda", "Eicher"])}</select></div>
 <div><label for="s-hp">Engine or motor power</label><select id="s-hp"><option value="">Any power</option>{opt([("0,2", "Up to 2 HP"), ("2,5", "2 to 5 HP"), ("5,10", "5 to 10 HP"), ("10,20", "10 to 20 HP"), ("20,999", "20 HP and above")])}</select></div></form>
-<p class="status"><span role="status">{len(PRODUCTS)} products</span><button type="button" id="s-clear" hidden>Clear filters</button></p>
+<p class="status"><span role="status"></span><button type="button" id="s-clear" hidden>Clear filters</button></p>
 <div class="grid">{"".join(card(R, h, "h2") for s in CATS for g in CATS[s]["groups"] for h, p in PRODUCTS.items() if p["group"] == g and p["category"] == s)}</div>
 <div class="empty" hidden><h2>Nothing matches those filters</h2><p>We may still be able to get it.</p><a class="more" href="contact.html">Tell us what you need</a></div></section>""")
 
