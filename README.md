@@ -1,6 +1,6 @@
 # RMH Corporation Agencies website
 
-The site for www.rmhsince1942.com. It has no enquiry form: visitors call, use WhatsApp or visit.
+The site for rmhsince1942.com. It has no enquiry form: visitors call, use WhatsApp or visit.
 
 - The files at the top level (`index.html`, `pages/`, `products/`, `img/` and the rest) are the finished website: 90 pages, plus small forwarding pages for old addresses. GitHub Pages serves them.
 - `source/` is what it is built from. Edit the files in `source/data/`, then run `python3 source/build.py` (needs only Python 3).

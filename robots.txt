@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.rmhsince1942.com/sitemap.xml
+Sitemap: https://rmhsince1942.com/sitemap.xml
