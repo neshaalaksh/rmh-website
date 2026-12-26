@@ -1,0 +1,32 @@
+[
+ [
+  "Water from a borewell",
+  "submersible-pumps",
+  "Sits inside the bore. Sizes from 0.5 to 60 HP cover one house or a whole village."
+ ],
+ [
+  "Weak pressure at the taps",
+  "pressure-booster-pump",
+  "Holds the pressure steady when several taps are open at once."
+ ],
+ [
+  "A field with no power line",
+  "sv1-water-cooled-pumpset",
+  "A diesel pumpset that moves up to 2,250 litres a minute."
+ ],
+ [
+  "A basement that floods",
+  "eterna-series-sw-bw-single-phase",
+  "Switches itself on as the water rises, and off again. Runs on ordinary single phase."
+ ],
+ [
+  "Power cuts at home",
+  "eu30is",
+  "A quiet petrol set that can run an air conditioner along with other appliances."
+ ],
+ [
+  "Backup for a factory or large building",
+  "water-cooled-genset",
+  "Diesel sets from 25 to 50 kW, with push-button start."
+ ]
+]

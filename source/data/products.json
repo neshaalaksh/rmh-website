@@ -1,0 +1,6691 @@
+{
+ "varsha-series": {
+  "name": "Varsha Series pumpset",
+  "type": "Air-cooled diesel pumpset",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Irrigation pumpsets",
+  "image": "varsha-series.webp",
+  "description": "A 4 or 5 HP diesel engine and pump on one base, for fields with no power connection. It is air-cooled, so there is no radiator or cooling water to look after. Lifts water between 7.6 and 24.2 metres.",
+  "features": [],
+  "uses": [
+   "Irrigation",
+   "Pumping water to tanker lorries"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "7.6 to 24.2 m"
+     ],
+     [
+      "Discharge",
+      "Up to 17.7 litres/sec"
+     ],
+     [
+      "Power",
+      "4 / 5 HP"
+     ],
+     [
+      "Speed",
+      "1800 / 2600 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   4.0,
+   5.0
+  ],
+  "old": "Varsha Series",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Power",
+    "4 / 5 HP"
+   ],
+   [
+    "Head",
+    "7.6 to 24.2 m"
+   ],
+   [
+    "Discharge",
+    "Up to 17.7 litres/sec"
+   ],
+   [
+    "Speed",
+    "1800 / 2600 RPM"
+   ]
+  ]
+ },
+ "supermono-water-cooled-pumpset": {
+  "name": "Supermono pumpset",
+  "type": "Water-cooled diesel pumpset",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Irrigation pumpsets",
+  "image": "supermono-water-cooled-pumpset.webp",
+  "description": "A 5 HP water-cooled diesel pumpset with wide 100 x 100 mm suction and delivery, moving up to 22 litres a second. Suited to flood irrigation and to filling tanker lorries.",
+  "features": [],
+  "uses": [
+   "Irrigation",
+   "Pumping water to tanker lorries"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "10 to 19 m"
+     ],
+     [
+      "Discharge",
+      "Up to 22 litres/sec"
+     ],
+     [
+      "Power",
+      "5 HP"
+     ],
+     [
+      "Speed",
+      "1600 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Suction x delivery",
+      "100 x 100 mm"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.0,
+   5.0
+  ],
+  "old": "SUPERMONO - Water-Cooled Pumpset",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Power",
+    "5 HP"
+   ],
+   [
+    "Head",
+    "10 to 19 m"
+   ],
+   [
+    "Discharge",
+    "Up to 22 litres/sec"
+   ],
+   [
+    "Speed",
+    "1600 RPM"
+   ]
+  ]
+ },
+ "av1-va2-water-cooled-pumpset": {
+  "name": "AV1 VA2+ pumpset",
+  "type": "Water-cooled diesel pumpset",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Irrigation pumpsets",
+  "image": "av1-va2-water-cooled-pumpset.webp",
+  "description": "A 5 HP single-cylinder diesel pumpset that runs at a steady 1500 RPM and delivers up to 21.5 litres a second. Works best for lifts of about 13 to 17 metres.",
+  "features": [],
+  "uses": [
+   "Irrigation",
+   "Pumping water to tanker lorries"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "12.8 to 17.6 m"
+     ],
+     [
+      "Discharge",
+      "Up to 21.5 litres/sec"
+     ],
+     [
+      "Power",
+      "5 HP"
+     ],
+     [
+      "Speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Suction x delivery",
+      "80 x 65 mm"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.0,
+   5.0
+  ],
+  "old": "AV1 VA2+ - Water Cooled Pumpset",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Power",
+    "5 HP"
+   ],
+   [
+    "Head",
+    "12.8 to 17.6 m"
+   ],
+   [
+    "Discharge",
+    "Up to 21.5 litres/sec"
+   ],
+   [
+    "Speed",
+    "1500 RPM"
+   ]
+  ]
+ },
+ "av1-xl-water-cooled-pumpset": {
+  "name": "AV1 XL pumpset",
+  "type": "Water-cooled diesel pumpset",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Irrigation pumpsets",
+  "image": "av1-xl-water-cooled-pumpset.webp",
+  "description": "The wider-range AV1, offered from 5 to 8 HP and at two speeds. It reaches a head of 22.3 metres, so it covers more well depths than the VA2+.",
+  "features": [],
+  "uses": [
+   "Irrigation",
+   "Pumping water to tanker lorries"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "12.4 to 22.3 m"
+     ],
+     [
+      "Discharge",
+      "Up to 20.5 litres/sec"
+     ],
+     [
+      "Power",
+      "5 to 8 HP"
+     ],
+     [
+      "Speed",
+      "1500 / 2200 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.0,
+   8.0
+  ],
+  "old": "AV1 XL - Water Cooled Pumpset",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Power",
+    "5 to 8 HP"
+   ],
+   [
+    "Head",
+    "12.4 to 22.3 m"
+   ],
+   [
+    "Discharge",
+    "Up to 20.5 litres/sec"
+   ],
+   [
+    "Speed",
+    "1500 / 2200 RPM"
+   ]
+  ]
+ },
+ "sv1-water-cooled-pumpset": {
+  "name": "SV1 pumpset",
+  "type": "Water-cooled diesel pumpset",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Irrigation pumpsets",
+  "image": "sv1-water-cooled-pumpset.webp",
+  "description": "An 8 HP pumpset for larger fields. It has the highest discharge of our diesel pumpsets, up to 37.5 litres a second, with a head range of 8 to 22 metres.",
+  "features": [],
+  "uses": [
+   "Irrigation",
+   "Pumping water to tanker lorries"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "8.0 to 22.0 m"
+     ],
+     [
+      "Discharge",
+      "Up to 37.5 litres/sec"
+     ],
+     [
+      "Power",
+      "8 HP"
+     ],
+     [
+      "Speed",
+      "1800 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   8.0,
+   8.0
+  ],
+  "old": "SV1 - Water Cooled Pumpset",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Power",
+    "8 HP"
+   ],
+   [
+    "Head",
+    "8.0 to 22.0 m"
+   ],
+   [
+    "Discharge",
+    "Up to 37.5 litres/sec"
+   ],
+   [
+    "Speed",
+    "1800 RPM"
+   ]
+  ]
+ },
+ "air-cooled-dewatering-pumpset": {
+  "name": "Air-cooled dewatering pumpset",
+  "type": "Diesel dewatering pumpset",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Dewatering pumpsets",
+  "image": "air-cooled-dewatering-pumpset.webp",
+  "description": "A diesel pumpset for clearing water from construction sites, subways and flooded ground. Comes with one or two cylinders, from 6 to 13.3 HP, and needs no power supply on site.",
+  "features": [],
+  "uses": [
+   "Dewatering",
+   "Construction site",
+   "Water clogged areas",
+   "Subways"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "12 to 18 m"
+     ],
+     [
+      "Discharge",
+      "Up to 17.7 litres/sec"
+     ],
+     [
+      "Power",
+      "6 to 13.3 HP"
+     ],
+     [
+      "Speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   6.0,
+   13.3
+  ],
+  "old": "Air Cooled Dewatering Pumpset",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "6 to 13.3 HP"
+   ],
+   [
+    "Head",
+    "12 to 18 m"
+   ],
+   [
+    "Discharge",
+    "Up to 17.7 litres/sec"
+   ],
+   [
+    "Speed",
+    "1500 RPM"
+   ]
+  ]
+ },
+ "taf1-6hp": {
+  "name": "TAF1 engine, 6 HP",
+  "type": "Air-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Air-cooled engines",
+  "image": "taf1-6hp.webp",
+  "description": "A compact 6 HP hand-start engine for small site machines such as concrete mixers, tar sprayers and ice crushers. It can be supplied to turn in either direction, which helps when you are replacing an older engine.",
+  "features": [],
+  "uses": [
+   "Dewatering",
+   "Concrete mixer",
+   "Tar sprayer",
+   "Ice crusher"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "6 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise / anti clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   6.0,
+   6.0
+  ],
+  "old": "TAF1 - 6HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "6 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "daf-10-10hp": {
+  "name": "DAF 10 engine, 10 HP",
+  "type": "Air-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Air-cooled engines",
+  "image": "daf-10-10hp.webp",
+  "description": "A single-cylinder 10 HP engine for hoists, road cutting machines and dewatering pumps. Air cooling and hand starting mean no radiator and no battery to maintain.",
+  "features": [],
+  "uses": [
+   "Hoist",
+   "Dewatering",
+   "Road cutting machine",
+   "Ice crusher"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "10 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   10.0,
+   10.0
+  ],
+  "old": "DAF 10 - 10HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "10 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "ta2-12hp": {
+  "name": "TA2 engine, 12 HP",
+  "type": "Air-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Air-cooled engines",
+  "image": "ta2-12hp.webp",
+  "description": "A twin-cylinder 12 HP engine with self start, used to drive diesel gensets and pumpsets.",
+  "features": [],
+  "uses": [
+   "Diesel genset",
+   "Pumpset"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "12 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Anti-Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Self start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   12.0,
+   12.0
+  ],
+  "old": "TA2 - 12HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "12 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Self start"
+   ]
+  ]
+ },
+ "taf2-13-3hp": {
+  "name": "TAF2 engine, 13.3 HP",
+  "type": "Air-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Air-cooled engines",
+  "image": "taf2-13-3hp.webp",
+  "description": "A twin-cylinder engine rated 12 to 13.3 HP, with hand start. Drives dewatering pumps, ice crushers and diesel gensets.",
+  "features": [],
+  "uses": [
+   "Dewatering",
+   "Ice crusher",
+   "Diesel genset"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "12 -13.3 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   12.0,
+   13.3
+  ],
+  "old": "TAF2 - 13.3HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "12 to 13.3 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "da20-20hp": {
+  "name": "DA20 engine, 20 HP",
+  "type": "Air-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Air-cooled engines",
+  "image": "da20-20hp.webp",
+  "description": "The most powerful of our Kirloskar air-cooled engines. Two cylinders and self start, for marine use, gensets and larger pumpsets.",
+  "features": [],
+  "uses": [
+   "Marine application",
+   "Diesel genset",
+   "Pumpset"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "20 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Anti-Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Self start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   20.0,
+   20.0
+  ],
+  "old": "DA20 - 20HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "20 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Self start"
+   ]
+  ]
+ },
+ "dm-10-10hp": {
+  "name": "DM 10 engine, 10 HP",
+  "type": "Water-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Water-cooled engines",
+  "image": "dm-10-10hp.webp",
+  "description": "A single-cylinder 10 HP engine for pumpsets and inboard boats. Water cooling suits it to places where water is always at hand.",
+  "features": [],
+  "uses": [
+   "Pumpset",
+   "In-Board marine (IBM)"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "10 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   10.0,
+   10.0
+  ],
+  "old": "DM 10 10HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "10 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "dm-14-14hp": {
+  "name": "DM 14 engine, 14 HP",
+  "type": "Water-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Water-cooled engines",
+  "image": "dm-14-14hp.webp",
+  "description": "The step up from the DM 10: 14 HP from a single cylinder at 1500 RPM, with hand start. For pumpsets and inboard marine use.",
+  "features": [],
+  "uses": [
+   "Pumpset",
+   "In-Board marine (IBM)"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "14 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   14.0,
+   14.0
+  ],
+  "old": "DM 14 - 14HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "14 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "tv2-14hp": {
+  "name": "TV2 engine, 14 HP",
+  "type": "Water-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Water-cooled engines",
+  "image": "tv2-14hp.webp",
+  "description": "A twin-cylinder 14 HP engine for marine use, with hand start and a steady 1500 RPM.",
+  "features": [],
+  "uses": [
+   "Marine application"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "14 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   14.0,
+   14.0
+  ],
+  "old": "TV2 - 14HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "14 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "dm20-20hp": {
+  "name": "DM20 engine, 20 HP",
+  "type": "Water-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Water-cooled engines",
+  "image": "dm20-20hp.webp",
+  "description": "A 20 HP water-cooled engine for large pumpsets and inboard marine use, with hand start.",
+  "features": [],
+  "uses": [
+   "Pumpset",
+   "In-Board marine (IBM)"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "20 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Hand start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   20.0,
+   20.0
+  ],
+  "old": "DM20 - 20HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "20 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Hand start"
+   ]
+  ]
+ },
+ "dm28-25-5-hp": {
+  "name": "DM28 engine, 25.5 HP",
+  "type": "Water-cooled diesel engine",
+  "brand": "Kirloskar",
+  "category": "agri-engines",
+  "group": "Water-cooled engines",
+  "image": "dm28-25-5-hp.webp",
+  "description": "The largest Kirloskar engine in this range at 25.5 HP, with electric start. For heavy pumping and dewatering.",
+  "features": [],
+  "uses": [
+   "Pumpset",
+   "Dewatering"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rated output",
+      "25.5 HP"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Rotation",
+      "Clockwise, seen from flywheel"
+     ],
+     [
+      "Starting",
+      "Electric start"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   25.5,
+   25.5
+  ],
+  "old": "DM28 - 25.5 HP",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Output",
+    "25.5 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Starting",
+    "Electric start"
+   ]
+  ]
+ },
+ "mini-series": {
+  "name": "Mini Series",
+  "type": "Domestic monobloc pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Home and domestic pumps",
+  "image": "mini-series.webp",
+  "description": "Small, light pumps that fill the overhead tank at home. They also run garden sprinklers, fountains and RO plant feed. Available from 0.5 to 1.5 HP, for single or three phase supply.",
+  "features": [
+   "Pumps are fitted with shielded ball bearing",
+   "High efficiency and energy saving design",
+   "Dynamically balanced rotating parts",
+   "Light weight and compact design"
+  ],
+  "uses": [
+   "Water supply to over head tanks in bungalows",
+   "Gardens / fountains",
+   "Feed water to RO plants",
+   "Domestic water supply",
+   "Construction site",
+   "Lawn sprinklers"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 52 m"
+     ],
+     [
+      "Discharge",
+      "Up to 4500 litres/hour"
+     ],
+     [
+      "Power",
+      "0.37 to 1.1 kW (0.5 to 1.5 HP)"
+     ],
+     [
+      "Voltage",
+      "180 to 240 V (single phase), 300 to 440 V (three phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   1.5
+  ],
+  "old": "Mini Series",
+  "jobs": [
+   "home-water"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 1.5 HP"
+   ],
+   [
+    "Head",
+    "Up to 52 m"
+   ],
+   [
+    "Discharge",
+    "Up to 4500 litres/hour"
+   ],
+   [
+    "Supply",
+    "Single or three phase"
+   ]
+  ]
+ },
+ "hi-lifter-pumps": {
+  "name": "Hi-Lifter pump",
+  "type": "Self-priming domestic pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Home and domestic pumps",
+  "image": "hi-lifter-pumps.webp",
+  "description": "Lifts drinking water from a sump, tank or shallow well up to apartments and bungalows as high as 50 metres. It primes itself, resists rust, and has a thermal cut-out that protects the motor from overload.",
+  "features": [
+   "Self priming",
+   "Corrosion and rust free",
+   "Thermal overload protector prevents motor burning due to overload",
+   "Elegant design",
+   "Suitable for lifting water to greater heights with high pressure"
+  ],
+  "uses": [
+   "Lifting drinking water to apartments and bungalows",
+   "Pumping water from shallow wells and tanks",
+   "Suitable for pressure boosting systems"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 50 m"
+     ],
+     [
+      "Discharge",
+      "Up to 75 litres/min"
+     ],
+     [
+      "Power",
+      "0.37 to 0.93 kW (0.5 to 1.25 HP)"
+     ],
+     [
+      "Voltage",
+      "200 to 220 V (single phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   1.25
+  ],
+  "old": "Hi-Lifter pumps",
+  "jobs": [
+   "home-water"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 1.25 HP"
+   ],
+   [
+    "Head",
+    "Up to 50 m"
+   ],
+   [
+    "Discharge",
+    "Up to 75 litres/min"
+   ],
+   [
+    "Supply",
+    "Single phase"
+   ]
+  ]
+ },
+ "jet-pump": {
+  "name": "Jet pump",
+  "type": "Borewell and open well pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Home and domestic pumps",
+  "image": "jet-pump.webp",
+  "description": "Draws water from as deep as 48 metres while the motor stays above ground, where it is easy to reach for service. For homes, gardens and small irrigation.",
+  "features": [
+   "Pumps are fitted with shielded ball bearing",
+   "High efficiency and energy saving design",
+   "Dynamically balanced rotating parts",
+   "Light weight and compact design"
+  ],
+  "uses": [
+   "Domestic water supply",
+   "Water supply to over head tanks in bungalows",
+   "Gardening and irrigation",
+   "Clear water handling in industries",
+   "Lawn sprinklers"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Depth to water",
+      "Up to 48 m"
+     ],
+     [
+      "Discharge",
+      "Up to 3600 litres/hour"
+     ],
+     [
+      "Power",
+      "0.37 to 1.1 kW (0.5 to 1.5 HP)"
+     ],
+     [
+      "Voltage",
+      "180 to 240 V (single phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   1.5
+  ],
+  "old": "Jet Pump",
+  "jobs": [
+   "irrigate",
+   "home-water"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 1.5 HP"
+   ],
+   [
+    "Depth to water",
+    "Up to 48 m"
+   ],
+   [
+    "Discharge",
+    "Up to 3600 litres/hour"
+   ],
+   [
+    "Supply",
+    "Single phase"
+   ]
+  ]
+ },
+ "submersible-pumps": {
+  "name": "Submersible pumps",
+  "type": "Borewell pumps",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Home and domestic pumps",
+  "image": "submersible-pumps.webp",
+  "description": "Borewell pumps for everything from one house to a village water supply. They fit 3 to 9 inch bores, run from 0.5 to 60 HP and reach heads of 270 metres. Choose oil-cooled or water-cooled, in cast iron or stainless steel.",
+  "features": [
+   "High efficiency and energy saving design",
+   "Design to prevent overloading",
+   "Flatter efficiency curve",
+   "Dynamically balanced rotating parts",
+   "Suitable for horizontal applications"
+  ],
+  "uses": [
+   "Domestic and community water supply",
+   "Water supplied for high rise building",
+   "Gardening and small farm irrigation",
+   "Construction site",
+   "Ground water supply to water works",
+   "Rural water supply",
+   "Irrigation in horticulture & agriculture",
+   "Sprinkler and drip irrigation"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 270 m"
+     ],
+     [
+      "Discharge",
+      "Up to 3150 litres/min"
+     ],
+     [
+      "Power",
+      "0.37 to 45 kW (0.5 to 60 HP)"
+     ],
+     [
+      "Voltage",
+      "180 to 240 V (single phase), 300 to 440 V (three phase)"
+     ],
+     [
+      "Type of cooling",
+      "Both oil-cooled & water-cooled"
+     ],
+     [
+      "Models available",
+      "From 80 mm to 250 mm (3 inch to 9 inch)"
+     ],
+     [
+      "Material of construction",
+      "Available in cast iron & stainless steel"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   60.0
+  ],
+  "old": "Submersible Pumps",
+  "jobs": [
+   "irrigate",
+   "home-water"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 60 HP"
+   ],
+   [
+    "Head",
+    "Up to 270 m"
+   ],
+   [
+    "Discharge",
+    "Up to 3150 litres/min"
+   ],
+   [
+    "Supply",
+    "Single or three phase"
+   ]
+  ]
+ },
+ "pressure-booster-pump": {
+  "name": "Pressure booster pump",
+  "type": "Home pressure system",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Home and domestic pumps",
+  "image": "pressure-booster-pump.webp",
+  "description": "Keeps water pressure steady when several taps are open at once. For multi-jet showers, geysers, washing machines and vehicle washing. Comes with its own pressure tank and pressure switch.",
+  "features": [
+   "Dynamically balanced rotating parts",
+   "SS fabricated impellers and superior quality bearings",
+   "Thermal overload protector",
+   "Diaphragm type pressure tank made from high grade engineering material",
+   "Reliable and durable parts such as pressure switch, 5 way connector and italian make NRV and SS hose pipe"
+  ],
+  "uses": [
+   "Constant pressure at multi outlets",
+   "Multi jet shower panels",
+   "Washing machine, hot water geyser, gas geyser",
+   "Pressurized washing of vehicles",
+   "Kitchenware washing"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 52 m"
+     ],
+     [
+      "Discharge",
+      "Up to 140 litres/min"
+     ],
+     [
+      "Power",
+      "0.4 to 1.1 kW (0.6 to 1.5 HP)"
+     ],
+     [
+      "Pressure range",
+      "Up to 4.4 kg/cm²"
+     ],
+     [
+      "Voltage",
+      "180 to 240 V (single phase)"
+     ],
+     [
+      "Tank size",
+      "24 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.6,
+   1.5
+  ],
+  "old": "Pressure Booster Pump",
+  "jobs": [
+   "home-water"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.6 to 1.5 HP"
+   ],
+   [
+    "Head",
+    "Up to 52 m"
+   ],
+   [
+    "Discharge",
+    "Up to 140 litres/min"
+   ],
+   [
+    "Supply",
+    "Single phase"
+   ]
+  ]
+ },
+ "kds-1ph-3ph-monobloc": {
+  "name": "KDS monobloc",
+  "type": "Industrial monobloc pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "kds-1ph-3ph-monobloc.webp",
+  "description": "A 2 to 30 HP monobloc for clear water in cooling towers, air conditioning plants, fire fighting systems and farms. Its wide voltage design copes with uneven supply, and worn parts can be replaced.",
+  "features": [
+   "Flatter efficiency curve",
+   "Wide voltage design",
+   "Design to prevent overloading",
+   "Replaceable wearing parts",
+   "Dynamically balanced rotating parts",
+   "Rust-resistant CED coating (cathodic electro deposition)"
+  ],
+  "uses": [
+   "Air conditioning and refrigeration system",
+   "Cooling towers",
+   "Clear water handling at high pressure in industries",
+   "Irrigation in horticulture & agriculture",
+   "Fire fighting systems"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Discharge",
+      "Up to 39 litres/sec"
+     ],
+     [
+      "Power",
+      "1.5 to 22 kW (2 to 30 HP)"
+     ],
+     [
+      "Voltage",
+      "350 to 440 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "B class"
+     ],
+     [
+      "Protection",
+      "IP 44 / IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2.0,
+   30.0
+  ],
+  "old": "KDS 1Ph / 3Ph Monobloc",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "2 to 30 HP"
+   ],
+   [
+    "Discharge",
+    "Up to 39 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "kdi-monobloc": {
+  "name": "KDI monobloc",
+  "type": "Industrial monobloc pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "kdi-monobloc.webp",
+  "description": "A 2 to 30 HP monobloc that reaches a head of 76 metres and delivers up to 39 litres a second. Used in cooling towers, air conditioning plants, fire fighting and irrigation.",
+  "features": [
+   "Flatter efficiency curve",
+   "Wide voltage design",
+   "Design to prevent overloading",
+   "Replaceable wearing parts",
+   "Dynamically balanced rotating parts",
+   "Rust-resistant CED coating (cathodic electro deposition)"
+  ],
+  "uses": [
+   "Air conditioning and refrigeration system",
+   "Cooling towers",
+   "Clear water handling at high pressure in industries",
+   "Irrigation in horticulture & agriculture",
+   "Fire fighting systems"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 76 m"
+     ],
+     [
+      "Discharge",
+      "Up to 39 litres/sec"
+     ],
+     [
+      "Power",
+      "1.5 to 22 kW (2 to 30 HP)"
+     ],
+     [
+      "Voltage",
+      "350 to 440 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "B class"
+     ],
+     [
+      "Protection",
+      "IP 44 / IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2.0,
+   30.0
+  ],
+  "old": "KDI Monobloc",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "2 to 30 HP"
+   ],
+   [
+    "Head",
+    "Up to 76 m"
+   ],
+   [
+    "Discharge",
+    "Up to 39 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "kos": {
+  "name": "KOS openwell pump",
+  "type": "Openwell submersible monobloc",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "kos.webp",
+  "description": "A water-cooled monobloc with an IP 68 motor that works under water, so it needs no pump house. For community supply, high-rise buildings, construction sites and farms, from 0.5 to 15 HP.",
+  "features": [
+   "Wide voltage design",
+   "Dynamically balanced rotating parts",
+   "Replaceable wearing parts",
+   "Rust-resistant CED coating (cathodic electro deposition)",
+   "High efficiency and energy saving design",
+   "Advanced water cooled motors design"
+  ],
+  "uses": [
+   "Industrial service water supply scheme",
+   "Domestic and community water supply",
+   "Construction site",
+   "Irrigation in horticulture & agriculture",
+   "Water supplies for high rise building",
+   "Gardening and small farm irrigation",
+   "Water fountains",
+   "Water supply to over head tanks"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 76 m"
+     ],
+     [
+      "Discharge",
+      "Up to 38 litres/sec"
+     ],
+     [
+      "Power",
+      "0.37 to 11.2 kW (0.5 to 15 HP)"
+     ],
+     [
+      "Voltage",
+      "200 to 440 V (three phase)"
+     ],
+     [
+      "Protection",
+      "IP 68"
+     ],
+     [
+      "Insulation",
+      "B class"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   15.0
+  ],
+  "old": "KOS",
+  "jobs": [
+   "irrigate",
+   "home-water",
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 15 HP"
+   ],
+   [
+    "Head",
+    "Up to 76 m"
+   ],
+   [
+    "Discharge",
+    "Up to 38 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "kdt-high-head-monobloc-pump": {
+  "name": "KDT high head monobloc",
+  "type": "High head industrial pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "kdt-high-head-monobloc-pump.webp",
+  "description": "Built for height and pressure, with a head of up to 110 metres from 5 to 20 HP. For fire fighting systems, cooling towers and high-pressure water in factories.",
+  "features": [
+   "Flatter efficiency curve",
+   "High head applications",
+   "Wide voltage design",
+   "Design to prevent overloading",
+   "Replaceable wearing parts",
+   "Dynamically balanced rotating parts",
+   "High efficiency and energy saving design"
+  ],
+  "uses": [
+   "Air conditioning and refrigeration system",
+   "Cooling towers",
+   "Clear water handling at high pressure in industries",
+   "Fire fighting systems"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 110 m"
+     ],
+     [
+      "Discharge",
+      "Up to 20 litres/sec"
+     ],
+     [
+      "Power",
+      "3.7 to 15 kW (5 to 20 HP)"
+     ],
+     [
+      "Voltage",
+      "300 to 440 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "B / F class"
+     ],
+     [
+      "Protection",
+      "IP 44 / IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.0,
+   20.0
+  ],
+  "old": "KDT High Head Monobloc Pump",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "5 to 20 HP"
+   ],
+   [
+    "Head",
+    "Up to 110 m"
+   ],
+   [
+    "Discharge",
+    "Up to 20 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "in-line-pumps": {
+  "name": "In-line pumps",
+  "type": "Vertical multistage pumps",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "in-line-pumps.webp",
+  "description": "Vertical multistage pumps for very high heads, up to 323 metres, in a small floor area. The cartridge seal and splined shaft make servicing simpler.",
+  "features": [
+   "High head application",
+   "Superior pump hydraulics",
+   "Cartridge type mechanical seal",
+   "Splined shaft",
+   "Dynamically balanced rotating parts",
+   "Suitable for horizontal design"
+  ],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 323 m"
+     ],
+     [
+      "Discharge",
+      "Up to 110 m³/hr"
+     ],
+     [
+      "Power",
+      "0.37 to 45 kW (0.5 to 60 HP)"
+     ],
+     [
+      "Voltage",
+      "370 to 440 V (three phase)"
+     ],
+     [
+      "Protection",
+      "IP 55"
+     ],
+     [
+      "Insulation",
+      "F class"
+     ],
+     [
+      "pH range",
+      "5 to 9"
+     ],
+     [
+      "Altitude",
+      "Up to 1000 m"
+     ],
+     [
+      "Liquid temperature range",
+      "-20°C to 120°C"
+     ],
+     [
+      "Maximum operating pressure",
+      "16 bar (KCIL and KSIL, series 1 to 5), 25 bar (series 10 to 90)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   60.0
+  ],
+  "old": "In-line Pumps",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 60 HP"
+   ],
+   [
+    "Head",
+    "Up to 323 m"
+   ],
+   [
+    "Discharge",
+    "Up to 110 m³/hr"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "eterna-ss-monobloc": {
+  "name": "Eterna SS monobloc",
+  "type": "Stainless steel process pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "eterna-ss-monobloc.webp",
+  "description": "Every part that touches the liquid is stainless steel. Made for food processing, dairies, beverages, pharmaceuticals and demineralising plants, from 1 to 10 HP.",
+  "features": [
+   "Stainless steel: wetted components",
+   "Mechanical seal",
+   "High efficiency and energy saving design",
+   "Dynamically balanced rotating parts",
+   "Lightweight and compact design",
+   "Design to prevent overloading"
+  ],
+  "uses": [
+   "Pharmaceutical industries",
+   "Food processing",
+   "Demineralizing plant",
+   "Air conditioning and refrigeration system",
+   "Dairy and beverages"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 50 m"
+     ],
+     [
+      "Discharge",
+      "Up to 17.8 litres/sec"
+     ],
+     [
+      "Power",
+      "0.75 to 7.5 kW (1 to 10 HP)"
+     ],
+     [
+      "Voltage",
+      "350 to 440 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "F class"
+     ],
+     [
+      "pH range",
+      "5 to 9"
+     ],
+     [
+      "Liquid temperature range",
+      "-10°C to 85°C up to 3 HP, -20°C to 100°C from 5 HP"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.0,
+   10.0
+  ],
+  "old": "Eterna SS Monobloc",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 to 10 HP"
+   ],
+   [
+    "Head",
+    "Up to 50 m"
+   ],
+   [
+    "Discharge",
+    "Up to 17.8 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "vertical-multistage-pump-kvm-single-phase": {
+  "name": "KVM vertical multistage pump",
+  "type": "Single phase high-pressure pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "vertical-multistage-pump-kvm-single-phase.webp",
+  "description": "High pressure from an ordinary single phase connection, with a head of up to 175 metres from a 3 HP motor. For RO plants, pressure boosting, irrigation, fire fighting and washing systems.",
+  "features": [
+   "High pressure and high head operation",
+   "Keyed shaft",
+   "Light weight",
+   "High efficiency",
+   "Suitable for lifting water to greater heights with high pressure"
+  ],
+  "uses": [
+   "RO plant",
+   "Pressure boosting",
+   "Irrigation",
+   "Firefighting and washing systems",
+   "Air conditioners, cooling systems and industrial cooling"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 175 m"
+     ],
+     [
+      "Discharge",
+      "Up to 6 m³/hr"
+     ],
+     [
+      "Power",
+      "Up to 2.2 kW (3 HP)"
+     ],
+     [
+      "Voltage",
+      "200 to 220 V (single phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   3.0,
+   3.0
+  ],
+  "old": "Vertical Multistage Pump – KVM Single Phase",
+  "jobs": [
+   "irrigate",
+   "home-water",
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "3 HP"
+   ],
+   [
+    "Head",
+    "Up to 175 m"
+   ],
+   [
+    "Discharge",
+    "Up to 6 m³/hr"
+   ],
+   [
+    "Supply",
+    "Single phase"
+   ]
+  ]
+ },
+ "horizontal-multistage-pump-bch": {
+  "name": "BCH horizontal multistage pump",
+  "type": "Three phase high-pressure pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Industrial pumps",
+  "image": "horizontal-multistage-pump-bch.webp",
+  "description": "A compact pressure pump for RO plants, car washes, cooling systems and pressure boosting. From 0.5 to 5 HP, with flow up to 28 cubic metres an hour.",
+  "features": [
+   "High pressure and high head application",
+   "Compact and reliable",
+   "High efficiency and energy saving design"
+  ],
+  "uses": [
+   "RO plant",
+   "Pressure boosting",
+   "Car washing",
+   "High pressure liquid circulation in industries",
+   "Air conditioners and cooling systems"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 57 m"
+     ],
+     [
+      "Discharge",
+      "Up to 28 m³/hr"
+     ],
+     [
+      "Power",
+      "0.37 kW to 3.7 kW (0.5 HP to 5.0 HP)"
+     ],
+     [
+      "Voltage",
+      "415 V (three phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   5.0
+  ],
+  "old": "Horizontal Multistage Pump – BCH",
+  "jobs": [
+   "home-water",
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 5.0 HP"
+   ],
+   [
+    "Head",
+    "Up to 57 m"
+   ],
+   [
+    "Discharge",
+    "Up to 28 m³/hr"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "eterna-series-sw-bw-single-phase": {
+  "name": "Eterna SW / BW",
+  "type": "Single phase drainage pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Drainage and sewage submersibles",
+  "image": "eterna-series-sw-bw-single-phase.webp",
+  "description": "A ready-to-use drainage pump that switches itself on and off as the water rises and falls. For flooded basements, car parks, sumps and kitchen waste water, on an ordinary single phase supply.",
+  "features": [
+   "Automatic on-off switch",
+   "Ready to use",
+   "Corrosion free",
+   "TOP: thermal overload protector"
+  ],
+  "uses": [
+   "Removing stagnant water from basement/ underground parking areas / garages",
+   "Draining accumulated storm water in monsoons",
+   "Emptying water-tanks and pits for cleanings",
+   "Waste water from kitchens, hotels, clubs",
+   "Surplus water from sumps"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 12 m"
+     ],
+     [
+      "Discharge",
+      "Up to 330 litres/min"
+     ],
+     [
+      "Power",
+      "0.75 to 1.8 kW / 1 to 2.5 HP"
+     ],
+     [
+      "Voltage",
+      "180 to 240 V (single phase)"
+     ],
+     [
+      "Protection",
+      "IP 68"
+     ],
+     [
+      "Insulation",
+      "B class"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.0,
+   2.5
+  ],
+  "old": "Eterna Series SW / BW - Single Phase",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 to 2.5 HP"
+   ],
+   [
+    "Head",
+    "Up to 12 m"
+   ],
+   [
+    "Discharge",
+    "Up to 330 litres/min"
+   ],
+   [
+    "Supply",
+    "Single phase"
+   ]
+  ]
+ },
+ "eterna-series-cw-three-phase": {
+  "name": "Eterna CW",
+  "type": "Three phase sewage pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Drainage and sewage submersibles",
+  "image": "eterna-series-cw-three-phase.webp",
+  "description": "A strong submersible for sewage, flood water and deep excavations. From 1 to 20 HP, with up to 4800 litres a minute.",
+  "features": [
+   "High efficiency and energy saving design",
+   "Easy maintainable designs",
+   "Robust construction",
+   "Replaceable wearing parts",
+   "Dynamically balanced rotating parts"
+  ],
+  "uses": [
+   "Sewage pumping",
+   "Dewatering from basement, multi-storey, shopping malls, godown",
+   "Construction site",
+   "Dewatering foundation, trenches and pits",
+   "Flood water handling"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 70 m"
+     ],
+     [
+      "Discharge",
+      "Up to 4800 litres/min"
+     ],
+     [
+      "Power",
+      "0.75 to 15 kW (1 to 20 HP)"
+     ],
+     [
+      "Voltage",
+      "380 to 440 V (three phase)"
+     ],
+     [
+      "pH",
+      "6.5 to 7.5"
+     ],
+     [
+      "Maximum density",
+      "Up to 1050 kg/m3"
+     ],
+     [
+      "Protection",
+      "IP 68"
+     ],
+     [
+      "Insulation",
+      "B class"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.0,
+   20.0
+  ],
+  "old": "Eterna Series CW - Three Phase",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 to 20 HP"
+   ],
+   [
+    "Head",
+    "Up to 70 m"
+   ],
+   [
+    "Discharge",
+    "Up to 4800 litres/min"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "eterna-series-cwc-cutter-pump-three-phase": {
+  "name": "Eterna CWC cutter pump",
+  "type": "Sewage pump with cutter",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Drainage and sewage submersibles",
+  "image": "eterna-series-cwc-cutter-pump-three-phase.webp",
+  "description": "A built-in cutter shreds solids before they can block the pump. For toilets, septic tanks, restaurants, hotels and treatment plants.",
+  "features": [
+   "Water tight cable connection",
+   "Special cutter",
+   "Specially designed lifting handle",
+   "Stainless steel clamp"
+  ],
+  "uses": [
+   "Waste water discharge from water closets",
+   "Sewage from restaurants/hotels/camping sites",
+   "Effluents from abattoirs",
+   "Effluents & wastes from treatment plants",
+   "Sewage from septic tanks and sewer systems"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 39 m"
+     ],
+     [
+      "Discharge",
+      "Up to 290 litres/min"
+     ],
+     [
+      "Power",
+      "1.2 to 4.0 kW (1.6 to 5.5 HP)"
+     ],
+     [
+      "Voltage",
+      "415 V (three phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.6,
+   5.5
+  ],
+  "old": "Eterna Series CWC – Cutter Pump Three Phase",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "1.6 to 5.5 HP"
+   ],
+   [
+    "Head",
+    "Up to 39 m"
+   ],
+   [
+    "Discharge",
+    "Up to 290 litres/min"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "sp-series-monobloc": {
+  "name": "SP Series monobloc",
+  "type": "Self-priming dewatering pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Surface and self-priming pumps",
+  "image": "sp-series-monobloc.webp",
+  "description": "Primes itself quickly and passes suspended solids without clogging, with no foot valve needed. The compact, motor-in-one version for trenches, pits, effluent and sewage.",
+  "features": [
+   "Efficiency at par with internationally available pumps",
+   "Quick automatic self-priming action",
+   "Designed for automatic air release during priming",
+   "Non-clogging impeller to handle suspended solids",
+   "No need for foot valve"
+  ],
+  "uses": [
+   "Marine: pumping water from docks, ports, vessels",
+   "Industrial: petroleum products, chemicals, effluents, sewage, ash-water",
+   "Civil construction: dewatering foundation, trenches and pits",
+   "Mobile machinery: cooling water for marine engines and shovels",
+   "Public utilities: sewage pumping"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 24 m"
+     ],
+     [
+      "Discharge",
+      "Up to 17.5 litres/sec"
+     ],
+     [
+      "Power",
+      "0.5 to 5 HP"
+     ],
+     [
+      "Voltage",
+      "300 to 440 V (three phase), 180 to 240 V (single phase)"
+     ],
+     [
+      "Insulation",
+      "B / F class"
+     ],
+     [
+      "Protection",
+      "IP 44 / IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.5,
+   5
+  ],
+  "old": "SP Series Monobloc",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.5 to 5 HP"
+   ],
+   [
+    "Head",
+    "Up to 24 m"
+   ],
+   [
+    "Discharge",
+    "Up to 17.5 litres/sec"
+   ],
+   [
+    "Supply",
+    "Single or three phase"
+   ]
+  ]
+ },
+ "sp-series-motor-coupled": {
+  "name": "SP Series motor coupled",
+  "type": "Self-priming dewatering pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Surface and self-priming pumps",
+  "image": "sp-series-motor-coupled.webp",
+  "description": "The larger SP pump, coupled to a separate energy-efficient IE2 motor. Moves up to 80 litres a second of dirty water, and can be fitted on a trolley and taken to the job.",
+  "features": [
+   "Efficiency at par with internationally available pumps",
+   "Quick automatic self-priming action",
+   "Designed for automatic air release during priming",
+   "Non-clogging impeller to handle suspended solids",
+   "Portable, when fitted on trolley/trailer",
+   "No need for foot valve",
+   "Long life: due to replaceable wearing parts",
+   "Dynamically balanced rotating parts ensure minimum vibrations",
+   "Easy maintenance and spares availability"
+  ],
+  "uses": [
+   "Marine: pumping water from docks, ports, vessels",
+   "Industrial: petroleum products, chemicals, effluents, sewage, ash-water",
+   "Civil construction: dewatering foundation, trenches and pits",
+   "Mobile machinery: cooling water for marine engines and shovels",
+   "Public utilities: sewage pumping"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 44 m"
+     ],
+     [
+      "Discharge",
+      "Up to 80 litres/sec"
+     ],
+     [
+      "Power",
+      "0.75 to 18.7 kW (1 to 25 HP)"
+     ],
+     [
+      "Voltage",
+      "415 V ± 10% (three phase)"
+     ],
+     [
+      "Insulation",
+      "F class"
+     ],
+     [
+      "Protection",
+      "IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.0,
+   25.0
+  ],
+  "old": "SP Series Motor Coupled",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 to 25 HP"
+   ],
+   [
+    "Head",
+    "Up to 44 m"
+   ],
+   [
+    "Discharge",
+    "Up to 80 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "sp-series-bare-pump": {
+  "name": "SP Series bare pump",
+  "type": "Self-priming pump without motor",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Surface and self-priming pumps",
+  "image": "sp-series-bare-pump.webp",
+  "description": "The SP pump on its own, ready to couple to your own motor or diesel engine. Useful as a replacement, or on sites with no power.",
+  "features": [
+   "Quick automatic self-priming action",
+   "Designed for automatic air release during priming",
+   "Non-clogging impeller to handle suspended solids",
+   "Portable, when fitted on trolley/trailer",
+   "Suitable for engine / motor",
+   "No need for foot valve"
+  ],
+  "uses": [
+   "Marine: pumping water from docks, ports, vessels",
+   "Industrial: petroleum products, chemicals, effluents, sewage, ash-water",
+   "Civil construction: dewatering foundation, trenches and pits",
+   "Mobile machinery: cooling water for marine engines and shovels",
+   "Public utilities: sewage pumping"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 44 m"
+     ],
+     [
+      "Discharge",
+      "Up to 80 litres/sec"
+     ],
+     [
+      "Power",
+      "0.75 to 18.7 kW (1 to 25 HP) with motor, 1 to 26 HP with engine"
+     ],
+     [
+      "Voltage",
+      "415 V ± 10% (three phase)"
+     ],
+     [
+      "Insulation",
+      "F class (Motor coupled only)"
+     ],
+     [
+      "Protection",
+      "IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1,
+   26
+  ],
+  "old": "SP Series Bare Pump",
+  "jobs": [
+   "drain"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 to 25 HP"
+   ],
+   [
+    "Head",
+    "Up to 44 m"
+   ],
+   [
+    "Discharge",
+    "Up to 80 litres/sec"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "swimming-pool-pump-kpp-single-phase": {
+  "name": "KPP swimming pool pump",
+  "type": "Pool circulation pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Surface and self-priming pumps",
+  "image": "swimming-pool-pump-kpp-single-phase.webp",
+  "description": "Circulates and filters water for pools, spas and fountains. A basket in front of the pump catches leaves and hair, and the pump primes itself. From 0.75 to 3 HP, single phase.",
+  "features": [
+   "Pre-filter basket",
+   "Self priming",
+   "Light weight and compact design"
+  ],
+  "uses": [
+   "Water circulation systems like hot springs",
+   "Spa",
+   "Water treatment",
+   "Landscape fountains",
+   "Swimming pools"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Head",
+      "Up to 17.5 m"
+     ],
+     [
+      "Discharge",
+      "Up to 500 litres/min"
+     ],
+     [
+      "Power",
+      "0.55 kW to 2.2 kW (0.75 HP to 3.0 HP)"
+     ],
+     [
+      "Voltage",
+      "220 V (single phase)"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   0.75,
+   3.0
+  ],
+  "old": "Swimming Pool Pump – KPP Single Phase",
+  "jobs": [
+   "home-water"
+  ],
+  "key": [
+   [
+    "Power",
+    "0.75 to 3.0 HP"
+   ],
+   [
+    "Head",
+    "Up to 17.5 m"
+   ],
+   [
+    "Discharge",
+    "Up to 500 litres/min"
+   ],
+   [
+    "Supply",
+    "Single phase"
+   ]
+  ]
+ },
+ "kv-1ph-3ph-monobloc": {
+  "name": "KV vacuum pump",
+  "type": "Vacuum monobloc",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Vacuum pumps",
+  "image": "kv-1ph-3ph-monobloc.webp",
+  "description": "A small vacuum pump from 1 to 3 HP for priming large pumps and for drying, filtration, bottling and printing machines. Has a bronze impeller and tolerates voltage swings.",
+  "features": [
+   "Motor withstands wide voltage fluctuations",
+   "Impeller of high quality bronze material",
+   "Designed to prevent overloading and motor burning",
+   "Dynamically balanced rotating parts ensure minimum vibrations"
+  ],
+  "uses": [
+   "Priming of large pumps",
+   "Evacuation of air from suction pipes and chambers",
+   "Twist drilling machine, removing water from pulp layer, labelling, bottle filling deodorising",
+   "Drying, evaporation, distillation, filtration, sterilisation, condensation, degasification, sucking gases",
+   "Extrusion machines",
+   "Printing machines",
+   "Confectionery machine"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Vacuum",
+      "Up to 600 mm of mercury"
+     ],
+     [
+      "Air flow rate",
+      "Up to 55 m³/hr (at mean sea level)"
+     ],
+     [
+      "Power",
+      "0.75 to 2.2 kW (1 to 3 HP)"
+     ],
+     [
+      "Voltage",
+      "180 to 240 V (single phase), 300 to 440 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "B class"
+     ],
+     [
+      "Protection",
+      "IP 44"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.0,
+   3.0
+  ],
+  "old": "KV 1Ph/ 3Ph Monobloc",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 to 3 HP"
+   ],
+   [
+    "Vacuum",
+    "Up to 600 mm of Hg"
+   ],
+   [
+    "Air flow rate",
+    "Up to 55 m³/hr"
+   ],
+   [
+    "Supply",
+    "Single or three phase"
+   ]
+  ]
+ },
+ "dv-40-50-motor-coupled-pump": {
+  "name": "DV 40 / 50 vacuum pump, motor coupled",
+  "type": "Industrial vacuum pump",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Vacuum pumps",
+  "image": "dv-40-50-motor-coupled-pump.webp",
+  "description": "About three times the air flow of the KV, up to 162 cubic metres an hour, supplied with its motor. For distillation, drying, extrusion and other factory processes.",
+  "features": [
+   "Motor withstands wide voltage fluctuations",
+   "Impeller of high quality bronze material",
+   "Designed to prevent overloading and motor burning",
+   "Dynamically balanced rotating parts ensure minimum vibrations"
+  ],
+  "uses": [
+   "Priming of large pumps",
+   "Evacuation of air from suction pipes and chambers",
+   "Twist drilling machine, removing water from pulp layer, labelling, bottle filling deodorising",
+   "Drying, evaporation, distillation, filtration, sterilisation, condensation, degasification, sucking gases",
+   "Extrusion machines",
+   "Printing machines",
+   "Confectionery machine"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Vacuum",
+      "Up to 640 mm of mercury"
+     ],
+     [
+      "Air flow rate",
+      "Up to 162 m³/hr (at mean sea level)"
+     ],
+     [
+      "Power",
+      "3.7 to 7.5 kW (5 to 10 HP)"
+     ],
+     [
+      "Voltage",
+      "375 to 455 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "F class"
+     ],
+     [
+      "Protection",
+      "IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.0,
+   10.0
+  ],
+  "old": "DV 40 / 50 Motor Coupled Pump",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "5 to 10 HP"
+   ],
+   [
+    "Vacuum",
+    "Up to 640 mm of Hg"
+   ],
+   [
+    "Air flow rate",
+    "Up to 162 m³/hr"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "dv-40-50-bare-pump": {
+  "name": "DV 40 / 50 vacuum pump, bare",
+  "type": "Vacuum pump without motor",
+  "brand": "Kirloskar",
+  "category": "pumps",
+  "group": "Vacuum pumps",
+  "image": "dv-40-50-bare-pump.webp",
+  "description": "The DV vacuum pump without a motor, for replacing a worn unit or fitting to a 5 to 10 HP motor you already have.",
+  "features": [
+   "Motor withstands wide voltage fluctuations",
+   "Impeller of high quality bronze material",
+   "Designed to prevent overloading and motor burning",
+   "Dynamically balanced rotating parts ensure minimum vibrations"
+  ],
+  "uses": [
+   "Priming of large pumps",
+   "Evacuation of air from suction pipes and chambers",
+   "Twist drilling machine, removing water from pulp layer, labelling, bottle filling deodorising",
+   "Drying, evaporation, distillation, filtration, sterilisation, condensation, degasification, sucking gases",
+   "Extrusion machines",
+   "Printing machines",
+   "Confectionery machine"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Vacuum",
+      "Up to 640 mm of mercury"
+     ],
+     [
+      "Air flow rate",
+      "Up to 162 m³/hr (at mean sea level)"
+     ],
+     [
+      "Power",
+      "3.7 to 7.5 kW (5 to 10 HP)"
+     ],
+     [
+      "Voltage",
+      "375 to 455 V (three phase)"
+     ],
+     [
+      "Insulation",
+      "F class"
+     ],
+     [
+      "Protection",
+      "IP 55"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.0,
+   10.0
+  ],
+  "old": "DV 40 / 50 Bare Pump",
+  "jobs": [
+   "factory"
+  ],
+  "key": [
+   [
+    "Power",
+    "5 to 10 HP"
+   ],
+   [
+    "Vacuum",
+    "Up to 640 mm of Hg"
+   ],
+   [
+    "Air flow rate",
+    "Up to 162 m³/hr"
+   ],
+   [
+    "Supply",
+    "Three phase"
+   ]
+  ]
+ },
+ "k-oil-for-two-wheeler": {
+  "name": "K-Oil for two-wheelers",
+  "type": "Two-wheeler engine oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-for-two-wheeler.webp",
+  "description": "Kirloskar engine oil for motorcycles and scooters, in small packs for a single oil change.",
+  "features": [],
+  "uses": [
+   "Two wheeler"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Pack sizes",
+      "900 ml and 1 litre"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil for Two wheeler",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Pack sizes",
+    "900 ml and 1 litre"
+   ]
+  ]
+ },
+ "kirloskar-k-oil-20w40": {
+  "name": "K-Oil 20W40 for tractors",
+  "type": "Tractor engine oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "kirloskar-k-oil-20w40.webp",
+  "description": "A 20W40 multigrade engine oil for tractors. The pack sizes run from a 1 litre top-up to a 210 litre barrel for fleets and workshops.",
+  "features": [],
+  "uses": [
+   "Tractors"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Grade",
+      "20W40"
+     ],
+     [
+      "Pack sizes",
+      "1, 5, 6, 7.5, 8.5, 10, 20, 50 and 210 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "Kirloskar K-Oil (20W40)",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Grade",
+    "20W40"
+   ],
+   [
+    "Pack sizes",
+    "1, 5, 6, 7.5, 8.5, 10, 20, 50 and 210 litres"
+   ]
+  ]
+ },
+ "k-oil-champion-15w40": {
+  "name": "K-Oil Champion 15W40",
+  "type": "Engine oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-champion-15w40.webp",
+  "description": "A 15W40 engine oil in ten pack sizes, from 1 litre up to a 210 litre barrel. Check your engine manual for the grade it needs, or ask us.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Grade",
+      "15W40"
+     ],
+     [
+      "Pack sizes",
+      "1, 3, 5, 7.5, 8.5, 10, 15, 20, 50 and 210 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-oil Champion (15W40)",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Grade",
+    "15W40"
+   ],
+   [
+    "Pack sizes",
+    "1, 3, 5, 7.5, 8.5, 10, 15, 20, 50 and 210 litres"
+   ]
+  ]
+ },
+ "kirloskar-k-oil-for-diesel-engines-20w40": {
+  "name": "K-Oil 20W40 for diesel engines",
+  "type": "Diesel engine oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "kirloskar-k-oil-for-diesel-engines-20w40.webp",
+  "description": "A 20W40 oil for diesel engines, from Kirloskar, who also make engines. Packs start at 500 ml, so you can buy just what one oil change needs.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Grade",
+      "20W40"
+     ],
+     [
+      "Pack sizes",
+      "500 ml, 1, 1.2, 1.5, 5, 7.5, 10, 50 and 210 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "Kirloskar K-oil for Diesel Engines (20W40)",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Grade",
+    "20W40"
+   ],
+   [
+    "Pack sizes",
+    "500 ml, 1, 1.2, 1.5, 5, 7.5, 10, 50 and 210 litres"
+   ]
+  ]
+ },
+ "k-oil-gear-oil-ep-80w-90": {
+  "name": "K-Oil gear oil EP 80W-90",
+  "type": "Gear oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-gear-oil-ep-80w-90.webp",
+  "description": "An extreme pressure (EP) gear oil in 80W-90 grade, for gearboxes that specify it.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Grade",
+      "80W-90"
+     ],
+     [
+      "Pack sizes",
+      "1, 5, 20 and 50 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil Gear oil (EP 80W-90)",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Grade",
+    "80W-90"
+   ],
+   [
+    "Pack sizes",
+    "1, 5, 20 and 50 litres"
+   ]
+  ]
+ },
+ "k-oil-axle-oil": {
+  "name": "K-Oil axle oil",
+  "type": "Axle oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-axle-oil.webp",
+  "description": "Heavy duty rear axle oil from Kirloskar, for axles that work under load.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Pack sizes",
+      "1, 5, 20 and 50 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil Axle oil",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Pack sizes",
+    "1, 5, 20 and 50 litres"
+   ]
+  ]
+ },
+ "k-oil-hydraulic-oil-aw-32-46-68": {
+  "name": "K-Oil hydraulic oil AW 32, 46, 68",
+  "type": "Hydraulic oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-hydraulic-oil-aw-32-46-68.webp",
+  "description": "Anti-wear (AW) hydraulic oil in three viscosity grades. Tell us the grade your machine's manual asks for: 32, 46 or 68.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Grade",
+      "AW 32, 46, 68"
+     ],
+     [
+      "Pack sizes",
+      "1, 5, 20 and 50 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil Hydraulic oil (AW 32, 46, 68)",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Grade",
+    "AW 32, 46, 68"
+   ],
+   [
+    "Pack sizes",
+    "1, 5, 20 and 50 litres"
+   ]
+  ]
+ },
+ "k-oil-pumpset-oil-20w40": {
+  "name": "K-Oil pumpset oil 20W40",
+  "type": "Pumpset engine oil",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-pumpset-oil-20w40.webp",
+  "description": "A 20W40 oil made for diesel pumpset engines. A natural match for the Kirloskar pumpsets we sell.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Grade",
+      "20W40"
+     ],
+     [
+      "Pack sizes",
+      "1, 5, 20 and 50 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil Pumpset oil (20W40)",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Grade",
+    "20W40"
+   ],
+   [
+    "Pack sizes",
+    "1, 5, 20 and 50 litres"
+   ]
+  ]
+ },
+ "k-oil-tq": {
+  "name": "K-Oil TQ",
+  "type": "Kirloskar lubricant",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-tq.webp",
+  "description": "A Kirloskar K-Oil lubricant in four pack sizes. Call us with your machine's make and model and we will confirm whether TQ is the right oil for it.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Pack sizes",
+      "1, 5, 20 and 50 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil TQ",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Pack sizes",
+    "1, 5, 20 and 50 litres"
+   ]
+  ]
+ },
+ "k-oil-x-hora": {
+  "name": "K-Oil X-Hora",
+  "type": "Kirloskar lubricant",
+  "brand": "Kirloskar",
+  "category": "oil",
+  "group": "Kirloskar K-Oil",
+  "image": "k-oil-x-hora.webp",
+  "description": "A Kirloskar lubricant in four pack sizes. Call us with your machine's make and model and we will confirm whether X-Hora is the right oil for it.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Pack sizes",
+      "1, 5, 20 and 50 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "K-Oil X-Hora",
+  "jobs": [
+   "oil"
+  ],
+  "key": [
+   [
+    "Pack sizes",
+    "1, 5, 20 and 50 litres"
+   ]
+  ]
+ },
+ "agro-engine-142-es-hs": {
+  "name": "Agro Engine 142 ES-HS",
+  "type": "12 HP air-cooled diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-142-es-hs.webp",
+  "description": "A 12 HP single-cylinder Eicher diesel. Air-cooled, so there is no radiator, coolant or water pump to go wrong.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "142 ES-HS"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "1"
+     ],
+     [
+      "Bore x stroke",
+      "100 mm x 125 mm"
+     ],
+     [
+      "Displacement",
+      "981 cc"
+     ],
+     [
+      "Compression ratio",
+      "17:1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "12 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "1560 + 10 RPM"
+     ],
+     [
+      "Low idle speed",
+      "950 + 50 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "0.45 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "5 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Spin-on / single"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF6 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Starter motor rating",
+      "12 V / 2.7 kW"
+     ],
+     [
+      "Alternator rating for battery charging",
+      "12 V / 23 A"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Single bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "12 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "Yes"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes"
+     ],
+     [
+      "Engine size, L x B x H",
+      "634 mm x 719 mm x 1046 mm"
+     ],
+     [
+      "Weight",
+      "250 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   12.0,
+   12.0
+  ],
+  "old": "Agro Engine 142 ES-HS",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "12 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "981 cc"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ]
+  ]
+ },
+ "agro-engine-142-hs": {
+  "name": "Agro Engine 142 HS",
+  "type": "12 HP hand-start diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-142-hs.webp",
+  "description": "The hand-start 12 HP Eicher diesel. With no starter motor to maintain, it suits remote sites and farms.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "142 HS"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "1"
+     ],
+     [
+      "Bore x stroke",
+      "100 mm x 125 mm"
+     ],
+     [
+      "Displacement",
+      "981 cc"
+     ],
+     [
+      "Compression ratio",
+      "17:1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "12 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "1560 + 10 RPM"
+     ],
+     [
+      "Low idle speed",
+      "950 + 50 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "0.45 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "5 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Spin-on / single"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF7 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Single bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "12 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "Yes"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes"
+     ],
+     [
+      "Engine size, L x B x H",
+      "634 mm x 751 mm x 1046 mm"
+     ],
+     [
+      "Weight",
+      "240 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   12.0,
+   12.0
+  ],
+  "old": "Agro Engine 142 HS",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "12 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "981 cc"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ]
+  ]
+ },
+ "agro-engine-143-hs-es-rvr": {
+  "name": "Agro Engine 143 HS/ES RVR",
+  "type": "Air-cooled diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-143-hs-es-rvr.webp",
+  "description": "A 981 cc single-cylinder Eicher diesel that turns clockwise, seen from the flywheel, where the 142 turns anti-clockwise. Pick this one when your machine needs that direction.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "143 HS/ES RVR"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Cylinders",
+      "1"
+     ],
+     [
+      "Bore x stroke",
+      "100 mm x 125 mm"
+     ],
+     [
+      "Displacement",
+      "981 cc"
+     ],
+     [
+      "Compression ratio",
+      "17:1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Clockwise"
+     ],
+     [
+      "Governing as per BS 5514",
+      "A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "5 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Spin-on"
+     ],
+     [
+      "Lubrication oil type",
+      "SAE 15W40 CF4 API"
+     ],
+     [
+      "Alternator rating for battery charging",
+      "12 V / 88 ah"
+     ],
+     [
+      "Engine fuel",
+      "Diesel"
+     ],
+     [
+      "Fuel filter",
+      "Secondary"
+     ],
+     [
+      "Engine size, L x B x H",
+      "634 mm x 725 mm x 1041 mm"
+     ],
+     [
+      "Weight",
+      "240 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "Agro Engine 143 HS/ES RVR",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "981 cc"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ],
+   [
+    "Weight",
+    "240 kg"
+   ]
+  ]
+ },
+ "agro-engine-222-es": {
+  "name": "Agro Engine 222 ES",
+  "type": "22 HP electric-start diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-222-es.webp",
+  "description": "A 22 HP air-cooled Eicher diesel, for work that is too heavy for the 12 HP models.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "222 ES"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "1"
+     ],
+     [
+      "Bore x stroke",
+      "115 mm x150 mm"
+     ],
+     [
+      "Displacement",
+      "1557 cc"
+     ],
+     [
+      "Compression ratio",
+      "17.8 : 1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "22 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "1560 + 10 RPM"
+     ],
+     [
+      "Low idle speed",
+      "480 + 20 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "1.1 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "6 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Paper element"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF4 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Starter motor rating",
+      "12 V / 2.7 kW"
+     ],
+     [
+      "Alternator rating for battery charging",
+      "12 V / 23 A"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Double bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "31 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "Yes"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes"
+     ],
+     [
+      "Engine size, L x B x H",
+      "795 mm x 864 mm x 1230 mm"
+     ],
+     [
+      "Weight",
+      "336 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   22.0,
+   22.0
+  ],
+  "old": "Agro Engine 222 ES",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "22 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "1557 cc"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ]
+  ]
+ },
+ "agro-engine-222-hs": {
+  "name": "Agro Engine 222 HS",
+  "type": "22 HP hand-start diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-222-hs.webp",
+  "description": "The hand-start version of the 22 HP Eicher diesel, for sites where you would rather not depend on a battery.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "222 HS"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "1"
+     ],
+     [
+      "Bore x stroke",
+      "115 mm x150 mm"
+     ],
+     [
+      "Displacement",
+      "1557 cc"
+     ],
+     [
+      "Compression ratio",
+      "17.8 : 1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "22 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "1560 + 10 RPM"
+     ],
+     [
+      "Low idle speed",
+      "480 + 20 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "1.1 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "6 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Paper element"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF4 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Double bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "30 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "No"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes (sensor and gauge combined)"
+     ],
+     [
+      "Engine size, L x B x H",
+      "795 mm x 864 mm x1230 mm"
+     ],
+     [
+      "Weight",
+      "330 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   22.0,
+   22.0
+  ],
+  "old": "Agro Engine 222 HS",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "22 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "1557 cc"
+   ],
+   [
+    "Cylinders",
+    "1"
+   ]
+  ]
+ },
+ "agro-engine-321-es": {
+  "name": "Agro Engine 321 ES",
+  "type": "32 HP twin-cylinder diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-321-es.webp",
+  "description": "The most powerful Eicher engine we sell: 32 HP from two cylinders at 2000 RPM. Air-cooled, to run for long hours in high heat.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "321 ES"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "2"
+     ],
+     [
+      "Bore x stroke",
+      "100 mm x 125 mm"
+     ],
+     [
+      "Displacement",
+      "1963 cc"
+     ],
+     [
+      "Compression ratio",
+      "17.1 : 1"
+     ],
+     [
+      "Rated speed",
+      "2000 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "32 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "2053 + 14 RPM"
+     ],
+     [
+      "Low idle speed",
+      "1780 + 20 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "1.1 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "7 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Paper element"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF4 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Starter motor rating",
+      "12 V / 2.7 kW"
+     ],
+     [
+      "Alternator rating for battery charging",
+      "12 V / 23 A"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Double bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "40 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "Yes"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes"
+     ],
+     [
+      "Engine size, L x B x H",
+      "683 mm x 941 mm x 1750 mm"
+     ],
+     [
+      "Weight",
+      "320 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   32.0,
+   32.0
+  ],
+  "old": "Agro Engine 321 ES",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "32 HP"
+   ],
+   [
+    "Rated speed",
+    "2000 RPM"
+   ],
+   [
+    "Displacement",
+    "1963 cc"
+   ],
+   [
+    "Cylinders",
+    "2"
+   ]
+  ]
+ },
+ "agro-engine-322-es": {
+  "name": "Agro Engine 322 ES",
+  "type": "24 HP twin-cylinder diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-322-es.webp",
+  "description": "A 24 HP two-cylinder Eicher diesel. Air-cooled, with no radiator to leak or choke during long running.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "322 ES"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "2"
+     ],
+     [
+      "Bore x stroke",
+      "100 mm x 125 mm"
+     ],
+     [
+      "Displacement",
+      "1963 cc"
+     ],
+     [
+      "Compression ratio",
+      "17.1 : 1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "24 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "1560 + 8 RPM"
+     ],
+     [
+      "Low idle speed",
+      "1350 + 50 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "1.1 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "7 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Paper element"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF4 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Starter motor rating",
+      "12 V / 2.7 kW"
+     ],
+     [
+      "Alternator rating for battery charging",
+      "12 V / 23 A"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Double bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "40 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "Yes"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes"
+     ],
+     [
+      "Engine size, L x B x H",
+      "736 mm x 941 mm x 1750 mm"
+     ],
+     [
+      "Weight",
+      "360 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   24.0,
+   24.0
+  ],
+  "old": "Agro Engine 322 ES",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "24 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "1963 cc"
+   ],
+   [
+    "Cylinders",
+    "2"
+   ]
+  ]
+ },
+ "agro-engine-323-es": {
+  "name": "Agro Engine 323 ES",
+  "type": "26 HP twin-cylinder diesel engine",
+  "brand": "Eicher",
+  "category": "industrial-engines",
+  "group": "Eicher air-cooled engines",
+  "image": "agro-engine-323-es.webp",
+  "description": "A 26 HP two-cylinder Eicher diesel, air-cooled for long days in high heat.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Engine model",
+      "323 ES"
+     ],
+     [
+      "Engine type",
+      "DI"
+     ],
+     [
+      "Aspiration",
+      "Natural"
+     ],
+     [
+      "Strokes",
+      "4"
+     ],
+     [
+      "Cylinders",
+      "2"
+     ],
+     [
+      "Bore x stroke",
+      "100 mm x 125 mm"
+     ],
+     [
+      "Displacement",
+      "1963 cc"
+     ],
+     [
+      "Compression ratio",
+      "17.1 : 1"
+     ],
+     [
+      "Rated speed",
+      "1500 RPM"
+     ],
+     [
+      "Duty",
+      "Continuous rating"
+     ],
+     [
+      "Rated power (IS 10000)",
+      "26 HP"
+     ],
+     [
+      "Rotation, seen from flywheel",
+      "Anti-clockwise"
+     ],
+     [
+      "High idle speed",
+      "1560 + 5 RPM"
+     ],
+     [
+      "Low idle speed",
+      "700 + 50 RPM"
+     ],
+     [
+      "Governing as per BS 5514",
+      "Mechanical - class A2"
+     ],
+     [
+      "Cooling medium",
+      "Air"
+     ],
+     [
+      "Air cleaner choke indicator",
+      "No"
+     ],
+     [
+      "Air cleaner type",
+      "Oil bath type"
+     ],
+     [
+      "Air cleaner oil capacity",
+      "1.1 litres"
+     ],
+     [
+      "Engine oil capacity, sump and filter",
+      "7 litres"
+     ],
+     [
+      "Lubrication filter",
+      "Spin-on / single"
+     ],
+     [
+      "Lubrication oil consumption",
+      "<0.5 % of fuel consumption"
+     ],
+     [
+      "Lubrication oil type",
+      "15W40-CF4 API"
+     ],
+     [
+      "Lubricating oil & oil filter change period",
+      "250 hrs"
+     ],
+     [
+      "Starter motor rating",
+      "12 V / 2.7 kW"
+     ],
+     [
+      "Alternator rating for battery charging",
+      "12 V / 23 A"
+     ],
+     [
+      "Engine fuel",
+      "Diesel (HSD)"
+     ],
+     [
+      "Fuel filter",
+      "Double bowl paper elements"
+     ],
+     [
+      "Fuel tank capacity",
+      "40 litres"
+     ],
+     [
+      "Oil pressure switch",
+      "Yes"
+     ],
+     [
+      "Liner temperature sensor",
+      "Yes"
+     ],
+     [
+      "Engine size, L x B x H",
+      "736 mm x 941 mm x 1750 mm"
+     ],
+     [
+      "Weight",
+      "370 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   26.0,
+   26.0
+  ],
+  "old": "Agro Engine 323 ES",
+  "jobs": [
+   "engine"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "26 HP"
+   ],
+   [
+    "Rated speed",
+    "1500 RPM"
+   ],
+   [
+    "Displacement",
+    "1963 cc"
+   ],
+   [
+    "Cylinders",
+    "2"
+   ]
+  ]
+ },
+ "eu30is": {
+  "name": "EU30is",
+  "type": "Silent inverter generator, 2.8 kVA",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda generators",
+  "image": "eu30is.webp",
+  "description": "Honda's ultra-silent inverter generator for homes, offices and clinics. Its 2800 VA output runs an air conditioner along with other appliances. It has electric and rope start, and adjusts engine speed to the load.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine type",
+      "Honda GX200T/OHV, single cylinder, air cooled"
+     ],
+     [
+      "Engine throttle",
+      "Electronic governor (load sensitive)"
+     ],
+     [
+      "Engine control panel display",
+      "i-Monitor equipped"
+     ],
+     [
+      "Choke",
+      "Auto"
+     ],
+     [
+      "Starting",
+      "Electric / recoil start"
+     ]
+    ]
+   ],
+   [
+    "Size and weight",
+    [
+     [
+      "Dry weight",
+      "59.5 kg"
+     ],
+     [
+      "Dimensions, L x W x H",
+      "710 x 482 x 570 mm"
+     ]
+    ]
+   ],
+   [
+    "Capacity",
+    [
+     [
+      "Max. output",
+      "3000 VA"
+     ],
+     [
+      "Rated output at 230 V, 50 Hz",
+      "2800 VA"
+     ]
+    ]
+   ],
+   [
+    "Fuel",
+    [
+     [
+      "Fuel type",
+      "Unleaded petrol"
+     ],
+     [
+      "Fuel tank capacity (litres)",
+      "12.5"
+     ]
+    ]
+   ],
+   [
+    "Highlights",
+    [
+     [
+      "Oil alert system",
+      "Yes"
+     ],
+     [
+      "AC circuit protection device",
+      "Yes"
+     ],
+     [
+      "Pilot lamp",
+      "Yes"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "EU30is",
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Output",
+    "2800 VA"
+   ],
+   [
+    "Max. output",
+    "3000 VA"
+   ],
+   [
+    "Starting",
+    "Electric / recoil start"
+   ],
+   [
+    "Dry weight",
+    "59.5 kg"
+   ]
+  ]
+ },
+ "eu70is": {
+  "name": "EU70is",
+  "type": "Silent inverter generator, 5.5 kVA",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda generators",
+  "image": "eu70is.webp",
+  "description": "The larger Honda inverter generator, giving 5.5 kVA for whole-house or office backup. Fuel injected, starts at the push of a button, and runs about 6.5 hours at rated load on a 19.2 litre tank.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Model",
+      "GX390T2"
+     ],
+     [
+      "Engine type",
+      "4 stroke, overhead valve, single cylinder, inclined by 25°"
+     ],
+     [
+      "Displacement",
+      "389 cc"
+     ],
+     [
+      "Ignition system",
+      "Full transistor ignition"
+     ],
+     [
+      "Fuel system",
+      "Electronically controlled fuel injection system"
+     ],
+     [
+      "Start system",
+      "Recoil & push button start"
+     ],
+     [
+      "Fuel capacity",
+      "19.2 litres"
+     ],
+     [
+      "Continuous operation at rated output",
+      "6.5 hours"
+     ],
+     [
+      "Sound power at rated output (dB)",
+      "85.2"
+     ],
+     [
+      "Noise level",
+      "86 dB"
+     ]
+    ]
+   ],
+   [
+    "Size and weight",
+    [
+     [
+      "Length x width x height",
+      "1261 x 680 x 722 mm"
+     ],
+     [
+      "Dry weight",
+      "123.2 kg"
+     ]
+    ]
+   ],
+   [
+    "Generator",
+    [
+     [
+      "Frequency",
+      "50 Hz"
+     ],
+     [
+      "Rated output",
+      "5.5 kVA"
+     ],
+     [
+      "Rated voltage",
+      "230 V"
+     ],
+     [
+      "Rated amperage",
+      "23.9 A"
+     ],
+     [
+      "Max. output",
+      "7.0 kVA"
+     ]
+    ]
+   ],
+   [
+    "Highlights",
+    [
+     [
+      "Oil alert system",
+      "Yes"
+     ],
+     [
+      "Air cleaner",
+      "Dual"
+     ],
+     [
+      "Fuel tank",
+      "Model specific large capacity fuel tank"
+     ],
+     [
+      "Exhaust",
+      "Model specific large capacity muffler with 3-way catalyzer"
+     ],
+     [
+      "Compliant regulations",
+      "India noise regulation Phase II, India emission regulation Phase II"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "EU70is",
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Output",
+    "5.5 kVA"
+   ],
+   [
+    "Max. output",
+    "7.0 kVA"
+   ],
+   [
+    "Displacement",
+    "389 cc"
+   ],
+   [
+    "Dry weight",
+    "123.2 kg"
+   ]
+  ]
+ },
+ "ex2400s": {
+  "name": "EX2400S",
+  "type": "Silent generator, 1.8 kVA",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda generators",
+  "image": "ex2400s.webp",
+  "description": "A closed, silent-type Honda generator giving 1.8 kVA at 230 volts, for essential loads at home or in a shop.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Model",
+      "GX160D"
+     ],
+     [
+      "Engine type",
+      "4 stroke, overhead valve, single cylinder, inclined by 25°"
+     ],
+     [
+      "Displacement",
+      "163 cc"
+     ],
+     [
+      "Bore x stroke",
+      "68.0 x 45.0 mm"
+     ],
+     [
+      "Cooling system",
+      "Forced air"
+     ],
+     [
+      "Ignition system",
+      "Transistorized magneto ignition"
+     ],
+     [
+      "Engine oil capacity",
+      "0.58 litres"
+     ],
+     [
+      "Fuel tank capacity",
+      "9.4 litres"
+     ],
+     [
+      "Spark plug",
+      "BPR6ES (NGK)"
+     ]
+    ]
+   ],
+   [
+    "Generator output",
+    [
+     [
+      "Rated voltage",
+      "230 V"
+     ],
+     [
+      "Rated frequency",
+      "50 Hz"
+     ],
+     [
+      "Rated output",
+      "1.8 kVA"
+     ]
+    ]
+   ],
+   [
+    "Size and weight",
+    [
+     [
+      "Description code",
+      "EEMD"
+     ],
+     [
+      "Length",
+      "985 mm"
+     ],
+     [
+      "Width",
+      "471 mm"
+     ],
+     [
+      "Height",
+      "722 mm"
+     ],
+     [
+      "Dry mass (Weight)",
+      "91.8 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "EX2400S",
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Output",
+    "1.8 kVA"
+   ],
+   [
+    "Displacement",
+    "163 cc"
+   ],
+   [
+    "Fuel tank capacity",
+    "9.4 litres"
+   ],
+   [
+    "Weight",
+    "91.8 kg"
+   ]
+  ]
+ },
+ "ep-1000": {
+  "name": "EP1000",
+  "type": "Portable generator, 750 VA",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda generators",
+  "image": "ep-1000.webp",
+  "description": "The smallest Honda generator we sell, at 27.4 kg. Its 750 VA covers lights, fans and chargers, for about 6.4 hours of continuous running.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Starting system",
+      "Recoil starter"
+     ],
+     [
+      "Fuel",
+      "Unleaded petrol"
+     ],
+     [
+      "Fuel tank capacity (L)",
+      "3.6"
+     ],
+     [
+      "Continuous running hours",
+      "Approx. 6.4 hrs"
+     ]
+    ]
+   ],
+   [
+    "Generator",
+    [
+     [
+      "Frequency",
+      "50 Hz"
+     ],
+     [
+      "Rated output",
+      "750 VA"
+     ],
+     [
+      "Maximum output",
+      "850 VA"
+     ],
+     [
+      "Dry weight",
+      "27.4 kg"
+     ],
+     [
+      "L x W x H",
+      "404 x 352 x 431 mm"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "EP 1000",
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Output",
+    "750 VA"
+   ],
+   [
+    "Dry weight",
+    "27.4 kg"
+   ]
+  ]
+ },
+ "wb30x": {
+  "name": "WB30X",
+  "type": "3 inch petrol water pump",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda water pumps",
+  "image": "wb30x.webp",
+  "description": "A 3 inch Honda petrol pump that moves up to 1100 litres a minute. Draws from canals, ponds and wells to irrigate level farmland quickly.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Type",
+      "4-Stroke, single cylinder, air cooled, horizontal shaft, over head valve"
+     ],
+     [
+      "Model",
+      "WB30X"
+     ],
+     [
+      "Displacement",
+      "163 cc"
+     ],
+     [
+      "Rated power",
+      "2.9 kW at 3600 RPM"
+     ],
+     [
+      "Fuel type",
+      "Petrol"
+     ]
+    ]
+   ],
+   [
+    "Pump",
+    [
+     [
+      "Type",
+      "Centrifugal self priming, monoblock horizontal with mechanical seal"
+     ],
+     [
+      "Size",
+      "80 x 80 mm"
+     ],
+     [
+      "Max. head",
+      "23 m"
+     ],
+     [
+      "Max. discharge",
+      "1100 litres/min"
+     ],
+     [
+      "Dry weight",
+      "28 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   3.9,
+   3.9
+  ],
+  "old": "WB30X",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "2.9 kW"
+   ],
+   [
+    "Max. head",
+    "23 m"
+   ],
+   [
+    "Max. discharge",
+    "1100 litres/min"
+   ],
+   [
+    "Displacement",
+    "163 cc"
+   ]
+  ]
+ },
+ "wb20xd": {
+  "name": "WB20XD",
+  "type": "2 inch high-lift petrol pump",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda water pumps",
+  "image": "wb20xd.webp",
+  "description": "A 2 inch Honda petrol pump that lifts water up to 32 metres, the highest of our Honda pumps. A good fit for sloping land and for carrying between fields.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Type",
+      "4-Stroke, single cylinder, air cooled, horizontal shaft, over head valve"
+     ],
+     [
+      "Model",
+      "WB20XD"
+     ],
+     [
+      "Displacement",
+      "163 cc"
+     ],
+     [
+      "Rated power",
+      "2.9 kW at 3600 RPM"
+     ],
+     [
+      "Fuel",
+      "Petrol"
+     ]
+    ]
+   ],
+   [
+    "Pump",
+    [
+     [
+      "Type",
+      "Centrifugal self priming, monoblock horizontal with mechanical seal"
+     ],
+     [
+      "Size",
+      "50 x 50 mm"
+     ],
+     [
+      "Max. head",
+      "32 m"
+     ],
+     [
+      "Max. discharge",
+      "670 litres/min"
+     ],
+     [
+      "Dry weight",
+      "26 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   3.9,
+   3.9
+  ],
+  "old": "WB20XD",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "2.9 kW"
+   ],
+   [
+    "Max. head",
+    "32 m"
+   ],
+   [
+    "Max. discharge",
+    "670 litres/min"
+   ],
+   [
+    "Displacement",
+    "163 cc"
+   ]
+  ]
+ },
+ "wb15x": {
+  "name": "WB15X",
+  "type": "1.5 inch petrol water pump",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda water pumps",
+  "image": "wb15x.webp",
+  "description": "The lightest Honda pump here at 15 kg. A 1.5 inch self-priming pump for small plots, gardens and tank filling.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Type",
+      "air cooled 4 stroke, o.H.V., petrol engine"
+     ],
+     [
+      "Model",
+      "WB15X"
+     ],
+     [
+      "Displacement",
+      "79.7 cc"
+     ],
+     [
+      "Rated power",
+      "1.5 kW at 3600 RPM"
+     ],
+     [
+      "Fuel",
+      "Petrol"
+     ]
+    ]
+   ],
+   [
+    "Pump",
+    [
+     [
+      "Type",
+      "Self priming pump"
+     ],
+     [
+      "Size",
+      "38 x 38 mm"
+     ],
+     [
+      "Max. head",
+      "26 m"
+     ],
+     [
+      "Max. discharge",
+      "160 litres/min"
+     ],
+     [
+      "Dry weight",
+      "15 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2.0,
+   2.0
+  ],
+  "old": "WB15X",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "1.5 kW"
+   ],
+   [
+    "Max. head",
+    "26 m"
+   ],
+   [
+    "Max. discharge",
+    "160 litres/min"
+   ],
+   [
+    "Displacement",
+    "79.7 cc"
+   ]
+  ]
+ },
+ "ws20x": {
+  "name": "WS20X",
+  "type": "2 inch petrol water pump",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda water pumps",
+  "image": "ws20x.webp",
+  "description": "A light 2 inch Honda pump for lower lifts, up to 16 metres, moving 520 litres a minute. It is not self-priming, so fill the pump with water before you start it.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Type",
+      "air cooled 4 stroke, o.H.V., petrol engine"
+     ],
+     [
+      "Model",
+      "WS20X"
+     ],
+     [
+      "Displacement",
+      "79.7 cc"
+     ],
+     [
+      "Rated power",
+      "1.5 kW at 3600 RPM"
+     ],
+     [
+      "Fuel",
+      "Petrol"
+     ]
+    ]
+   ],
+   [
+    "Pump",
+    [
+     [
+      "Type",
+      "Non self priming pump"
+     ],
+     [
+      "Size",
+      "50 x 50 mm"
+     ],
+     [
+      "Max. head",
+      "16 m"
+     ],
+     [
+      "Max. discharge",
+      "520 litres/min"
+     ],
+     [
+      "Weight",
+      "22 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2.0,
+   2.0
+  ],
+  "old": "WS20X",
+  "jobs": [
+   "irrigate"
+  ],
+  "key": [
+   [
+    "Rated power",
+    "1.5 kW"
+   ],
+   [
+    "Max. head",
+    "16 m"
+   ],
+   [
+    "Max. discharge",
+    "520 litres/min"
+   ],
+   [
+    "Displacement",
+    "79.7 cc"
+   ]
+  ]
+ },
+ "fq650": {
+  "name": "FQ650",
+  "type": "5.5 HP compact tiller",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda tillers",
+  "image": "fq650.webp",
+  "description": "A compact Honda power tiller for daily farm work. The 5.5 HP engine turns a 900 mm wide bed, and at 65.2 kg it is easy to handle. Two forward gears and one reverse.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GP200H"
+     ],
+     [
+      "Type",
+      "4 stroke, force air-cooled, OHV engine, single cylinder"
+     ],
+     [
+      "Displacement",
+      "196 cc"
+     ],
+     [
+      "Net power",
+      "4.2 kW at 3600RPM"
+     ],
+     [
+      "Max. torque",
+      "12.4 N-m at 2500 RPM"
+     ],
+     [
+      "Fuel tank capacity",
+      "2.4 litres"
+     ]
+    ]
+   ],
+   [
+    "Size and weight",
+    [
+     [
+      "Dimensions, L x W x H",
+      "1475 x 650 x 1000 mm"
+     ],
+     [
+      "Dry weight",
+      "65.2 kg"
+     ]
+    ]
+   ],
+   [
+    "Tiller",
+    [
+     [
+      "Tilling width",
+      "900 mm"
+     ],
+     [
+      "Adjustable handle height",
+      "3 levels"
+     ]
+    ]
+   ],
+   [
+    "Transmission",
+    [
+     [
+      "Mechanism from engine transmission",
+      "2 forward, 1 reverse gear"
+     ],
+     [
+      "Main clutch",
+      "Belt tension type"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   5.5,
+   5.5
+  ],
+  "old": "FQ650",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Net power",
+    "4.2 kW"
+   ],
+   [
+    "Tilling width",
+    "900 mm"
+   ],
+   [
+    "Displacement",
+    "196 cc"
+   ],
+   [
+    "Dry weight",
+    "65.2 kg"
+   ]
+  ]
+ },
+ "f300": {
+  "name": "F300",
+  "type": "2 HP mini tiller",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda tillers",
+  "image": "f300.webp",
+  "description": "A 38 kg mini tiller for vegetable beds and tight rows. The working width changes between 305 and 450 mm to suit your crop spacing.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GX 80D"
+     ],
+     [
+      "Type",
+      "4-stroke, OHV, single cylinder, inclined by 25°"
+     ],
+     [
+      "Displacement",
+      "79.7 cc"
+     ],
+     [
+      "Net power",
+      "1.49 kW (2 HP)"
+     ],
+     [
+      "Max. torque",
+      "4.5 N-m at 2500 RPM"
+     ],
+     [
+      "Fuel tank capacity",
+      "1.4 litres"
+     ],
+     [
+      "Continuous running hours",
+      "2.5 hrs"
+     ]
+    ]
+   ],
+   [
+    "Size and weight",
+    [
+     [
+      "Dimensions, L x W x H",
+      "1320 x 550 x 945 mm"
+     ],
+     [
+      "Dry weight",
+      "38 kg"
+     ]
+    ]
+   ],
+   [
+    "Equipment",
+    [
+     [
+      "Handle bar shape",
+      "Y shape-adjustable"
+     ],
+     [
+      "Cultivating width",
+      "305 to 450 mm, adjustable"
+     ],
+     [
+      "Tine diameter",
+      "300 mm"
+     ],
+     [
+      "Ground clearance",
+      "85 mm"
+     ]
+    ]
+   ],
+   [
+    "Transmission",
+    [
+     [
+      "Mechanism from engine transmission",
+      "V-Belt"
+     ],
+     [
+      "Main clutch",
+      "Belt tension type"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2.0,
+   2.0
+  ],
+  "old": "F300",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Net power",
+    "2 HP"
+   ],
+   [
+    "Tilling width",
+    "305 to 450 mm, adjustable"
+   ],
+   [
+    "Displacement",
+    "79.7 cc"
+   ],
+   [
+    "Dry weight",
+    "38 kg"
+   ]
+  ]
+ },
+ "fj500": {
+  "name": "FJ500",
+  "type": "4.8 HP power weeder",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda tillers",
+  "image": "fj500.webp",
+  "description": "Pulls out the weeds that take nutrients from your crop, in orchards, vegetable fields and flower farms. Till 24 or 36 inches wide, with two forward gears and one reverse.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GX160H1"
+     ],
+     [
+      "Type",
+      "4-stroke, OHV, single cylinder, inclined by 25°"
+     ],
+     [
+      "Net power",
+      "3.6 kW / 4.8 HP"
+     ],
+     [
+      "Displacement",
+      "163 cc"
+     ],
+     [
+      "Bore x stroke",
+      "68 x 45 mm"
+     ],
+     [
+      "Ignition system",
+      "Transistorized magneto ignition"
+     ],
+     [
+      "Fuel tank capacity",
+      "2.4 litres"
+     ],
+     [
+      "Continuous running hours",
+      "2.5 hrs"
+     ]
+    ]
+   ],
+   [
+    "Noise and vibration",
+    [
+     [
+      "Sound pressure level at operator's ears",
+      "80 dB (A)"
+     ],
+     [
+      "Vibration level at hand arm",
+      "11.2 m/s²"
+     ]
+    ]
+   ],
+   [
+    "Tiller",
+    [
+     [
+      "Tilling width",
+      "24 / 36 inches"
+     ],
+     [
+      "Tilling depth",
+      "3 / 5 inches"
+     ],
+     [
+      "Pins for rotor",
+      "6 stars"
+     ]
+    ]
+   ],
+   [
+    "Drive",
+    [
+     [
+      "Clutch",
+      "Belt tension type"
+     ],
+     [
+      "Transmission",
+      "Forward 2, reverse 1"
+     ],
+     [
+      "Transmission oil capacity",
+      "0.95 litres"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   4.8,
+   4.8
+  ],
+  "old": "FJ500",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Net power",
+    "4.8 HP"
+   ],
+   [
+    "Tilling width",
+    "24 / 36 inches"
+   ],
+   [
+    "Displacement",
+    "163 cc"
+   ],
+   [
+    "Fuel tank capacity",
+    "2.4 litres"
+   ]
+  ]
+ },
+ "umk450t-u2nt": {
+  "name": "UMK450T U2NT",
+  "type": "2 HP brush cutter, bar blade",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umk450t-u2nt.webp",
+  "description": "Honda's 2 HP four-stroke brush cutter with a 14 inch bar blade, for heavy weeds and fodder cutting. Built for professionals who use it all day, with a double padded harness.",
+  "features": [
+   "India's 1st and only 4 stroke brush cutter in 2 HP class",
+   "Double belt padded harness",
+   "360 degrees inclinable engine",
+   "14” bar blade"
+  ],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "Honda GX50T"
+     ],
+     [
+      "Engine type",
+      "4-stroke, overhead cam single cylinder, vertical type"
+     ],
+     [
+      "Displacement",
+      "47.9 cc"
+     ],
+     [
+      "Maximum power",
+      "1.47 kW (2 HP) at 7000 RPM"
+     ],
+     [
+      "Dry weight",
+      "8.2 kg"
+     ],
+     [
+      "Ignition system",
+      "Transistor magneto"
+     ],
+     [
+      "Air cleaner",
+      "Dry (paper type)"
+     ],
+     [
+      "Oil capacity",
+      "0.13 litre"
+     ],
+     [
+      "Starting system",
+      "Recoil starter"
+     ],
+     [
+      "Clutch system",
+      "Automatic centrifugal"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Size, L x W x H",
+      "1950 x 640 x 440 mm"
+     ],
+     [
+      "Handle type",
+      "U-Handle"
+     ],
+     [
+      "Throttle system",
+      "Trigger (2 motion)"
+     ],
+     [
+      "Attachment",
+      "14 inches (2-Teeth blade)"
+     ],
+     [
+      "Belt",
+      "Double belt"
+     ],
+     [
+      "Operating weight",
+      "9.2 kg"
+     ]
+    ]
+   ],
+   [
+    "Fuel",
+    [
+     [
+      "Fuel",
+      "Unleaded petrol"
+     ],
+     [
+      "Fuel tank capacity (litres)",
+      "0.63"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2,
+   2
+  ],
+  "old": "UMK450T U2NT",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Maximum power",
+    "2 HP"
+   ],
+   [
+    "Displacement",
+    "47.9 cc"
+   ],
+   [
+    "Operating weight",
+    "9.2 kg"
+   ],
+   [
+    "Dry weight",
+    "8.2 kg"
+   ]
+  ]
+ },
+ "umk450t-utnt": {
+  "name": "UMK450T UTNT",
+  "type": "2 HP brush cutter, nylon line",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umk450t-utnt.webp",
+  "description": "The 2 HP Honda brush cutter fitted with a nylon line head, for grass near walls, stones and tree trunks where a metal blade is unsafe.",
+  "features": [
+   "India's 1st and only 4 stroke brush cutter in 2 HP class",
+   "Double belt padded harness",
+   "360 degrees inclinable engine",
+   "3mm dia. nylon line cutter"
+  ],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GX50T"
+     ],
+     [
+      "Engine type",
+      "4-stroke, overhead cam single cylinder, vertical type"
+     ],
+     [
+      "Displacement",
+      "47.9 cc"
+     ],
+     [
+      "Maximum power",
+      "1.47 kW (2 HP) at 7000 RPM"
+     ],
+     [
+      "Dry weight",
+      "8.4 kg"
+     ],
+     [
+      "Ignition system",
+      "Transistor magneto"
+     ],
+     [
+      "Air cleaner",
+      "Dry (paper type)"
+     ],
+     [
+      "Oil capacity",
+      "0.1 litre"
+     ],
+     [
+      "Starting system",
+      "Recoil starter"
+     ],
+     [
+      "Clutch system",
+      "Automatic centrifugal"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Size, L x W x H",
+      "1875 x 640 x 470 mm"
+     ],
+     [
+      "Handle type",
+      "U-Handle"
+     ],
+     [
+      "Throttle system",
+      "Trigger (2 motion)"
+     ],
+     [
+      "Attachment",
+      "Nylon line cutter (3mm)"
+     ],
+     [
+      "Belt",
+      "Double belt"
+     ],
+     [
+      "Operating weight",
+      "9.1 kg"
+     ]
+    ]
+   ],
+   [
+    "Fuel",
+    [
+     [
+      "Fuel",
+      "Unleaded petrol"
+     ],
+     [
+      "Fuel tank capacity (litres)",
+      "0.63"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   2,
+   2
+  ],
+  "old": "UMK450T UTNT",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Maximum power",
+    "2 HP"
+   ],
+   [
+    "Displacement",
+    "47.9 cc"
+   ],
+   [
+    "Operating weight",
+    "9.1 kg"
+   ],
+   [
+    "Dry weight",
+    "8.4 kg"
+   ]
+  ]
+ },
+ "umk435t-u2nt": {
+  "name": "UMK435T U2NT",
+  "type": "Brush cutter with 3-teeth blade",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umk435t-u2nt.webp",
+  "description": "A 35.8 cc four-stroke Honda brush cutter for farms, gardens and landscaping. The engine runs at any angle, so it works on banks as well as flat ground.",
+  "features": [
+   "4-stroke",
+   "3 teeth blade cutter",
+   "Dry (paper type)",
+   "Overhead cam single cylinder"
+  ],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GX35T"
+     ],
+     [
+      "Engine type",
+      "4-stroke, overhead cam single cylinder, vertical type"
+     ],
+     [
+      "Displacement",
+      "35.8 cc"
+     ],
+     [
+      "Compression ratio",
+      "8.0 : 1"
+     ],
+     [
+      "Cooling system",
+      "Forced air"
+     ],
+     [
+      "Ignition system",
+      "Transistorized magneto ignition"
+     ],
+     [
+      "Air cleaner",
+      "Dry (paper type)"
+     ],
+     [
+      "Oil capacity",
+      "0.1 litre"
+     ],
+     [
+      "Starting system",
+      "Recoil starter"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Attachment",
+      "12 inch (3 teeth blade) nylon line cutter"
+     ],
+     [
+      "Dimensions, L x W x H",
+      "1928 x 637 x 428"
+     ],
+     [
+      "Cutter dia",
+      "305 mm"
+     ],
+     [
+      "Operating weight",
+      "8.05 kg"
+     ]
+    ]
+   ],
+   [
+    "Fuel",
+    [
+     [
+      "Fuel",
+      "Unleaded petrol"
+     ],
+     [
+      "Fuel tank capacity (litres)",
+      "0.63"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "UMK435T U2NT",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Displacement",
+    "35.8 cc"
+   ],
+   [
+    "Operating weight",
+    "8.05 kg"
+   ]
+  ]
+ },
+ "umk435t-uent": {
+  "name": "UMK435T UENT",
+  "type": "1.5 HP brush cutter",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umk435t-uent.webp",
+  "description": "A 1.5 HP four-stroke Honda brush cutter that takes on thick grass and heavy brush, with a 3-teeth blade and a nylon line cutter.",
+  "features": [
+   "3 teeth blade",
+   "Nylon line cutter",
+   "4 stroke OHV engine",
+   "Cutting diameter: 305",
+   "Operating weight: 8.05"
+  ],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GX35T"
+     ],
+     [
+      "Engine type",
+      "4-stroke, overhead cam single cylinder, vertical type"
+     ],
+     [
+      "Displacement",
+      "35.8 cc"
+     ],
+     [
+      "Power",
+      "1.5 HP"
+     ],
+     [
+      "Compression ratio",
+      "8.0 : 1"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Attachment",
+      "12 inch (3-teeth blade) nylon line cutter"
+     ],
+     [
+      "Dimensions, L x W x H",
+      "1928 x 637 x 428 mm"
+     ],
+     [
+      "Cutter dia",
+      "305 mm"
+     ],
+     [
+      "Operating weight",
+      "8.05 kg"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.5,
+   1.5
+  ],
+  "old": "UMK435T UENT",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Power",
+    "1.5 HP"
+   ],
+   [
+    "Displacement",
+    "35.8 cc"
+   ],
+   [
+    "Operating weight",
+    "8.05 kg"
+   ]
+  ]
+ },
+ "umr435t-ledt": {
+  "name": "UMR435T LEDT",
+  "type": "Backpack brush cutter",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umr435t-ledt.webp",
+  "description": "The engine rides on your back and a flexible shaft carries the cutter, so your arms only guide it. Best on slopes and between crop rows. Takes a 3-teeth blade or nylon cutter.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "Honda GX35T"
+     ],
+     [
+      "Engine type",
+      "4-Stroke back pack brush cutter"
+     ],
+     [
+      "Displacement",
+      "35.8 cc"
+     ],
+     [
+      "Clutch system",
+      "Automatic centrifugal"
+     ],
+     [
+      "Fuel capacity",
+      "0.63 litre"
+     ],
+     [
+      "Starting system",
+      "Recoil starter"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Size",
+      "2819 x 375 x 462 mm"
+     ],
+     [
+      "Dry weight",
+      "10.30 kg"
+     ],
+     [
+      "Wet weight",
+      "11.36/11.21 kg"
+     ]
+    ]
+   ],
+   [
+    "Frame",
+    [
+     [
+      "Belt",
+      "Backpack"
+     ],
+     [
+      "Pipe diameter",
+      "28 mm"
+     ],
+     [
+      "Blade type and size",
+      "3-Teeth Blade/10\" nylon cutter (2.7mm)"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "UMR435T LEDT",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Displacement",
+    "35.8 cc"
+   ],
+   [
+    "Dry weight",
+    "10.30 kg"
+   ]
+  ]
+ },
+ "umr435t-l2st": {
+  "name": "UMR435T L2ST",
+  "type": "Backpack brush cutter",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umr435t-l2st.webp",
+  "description": "A backpack Honda brush cutter with a detachable, flexible shaft, for weeding on slopes and between rows without tiring your arms.",
+  "features": [],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "Honda GX35T"
+     ],
+     [
+      "Engine type",
+      "4-Stroke back pack brush cutter"
+     ],
+     [
+      "Displacement",
+      "35.8 cc"
+     ],
+     [
+      "Clutch system",
+      "Automatic centrifugal"
+     ],
+     [
+      "Fuel capacity",
+      "0.63 litre"
+     ],
+     [
+      "Starting system",
+      "Recoil starter"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Size",
+      "1928 x 637 x 428 mm"
+     ],
+     [
+      "Dry weight",
+      "10.20 kg"
+     ],
+     [
+      "Wet weight",
+      "11.26 kg"
+     ]
+    ]
+   ],
+   [
+    "Frame",
+    [
+     [
+      "Belt",
+      "Backpack"
+     ],
+     [
+      "Pipe diameter",
+      "28 mm"
+     ],
+     [
+      "Blade type and size",
+      "2-Teeth Blade/12\""
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": "UMR435T L2ST",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Displacement",
+    "35.8 cc"
+   ],
+   [
+    "Dry weight",
+    "10.20 kg"
+   ]
+  ]
+ },
+ "umk425t-u2st": {
+  "name": "UMK425T U2ST",
+  "type": "1 HP light brush cutter",
+  "brand": "Honda",
+  "category": "honda-products",
+  "group": "Honda brush cutters",
+  "image": "umk425t-u2st.webp",
+  "description": "The lightest Honda brush cutter here at 6.77 kg, with a 1 HP four-stroke engine and a 2-teeth blade. For gardens, lawns and lighter weeding.",
+  "features": [
+   "4-stroke",
+   "2 teeth blade cutter",
+   "Semi-dry type",
+   "Overhead cam single cylinder"
+  ],
+  "uses": [],
+  "specs": [
+   [
+    "Engine",
+    [
+     [
+      "Engine",
+      "GX25"
+     ],
+     [
+      "Engine type",
+      "4-stroke, overhead cam single cylinder, vertical type"
+     ],
+     [
+      "Displacement",
+      "25 cc"
+     ],
+     [
+      "Power",
+      "1 HP"
+     ],
+     [
+      "Compression ratio",
+      "8.0 : 1"
+     ],
+     [
+      "Cooling system",
+      "Forced air"
+     ],
+     [
+      "Ignition system",
+      "Transistorized magneto ignition"
+     ],
+     [
+      "Air cleaner",
+      "Semi-dry type"
+     ],
+     [
+      "Oil capacity",
+      "0.08 litre"
+     ],
+     [
+      "Starting system",
+      "Recoil starter"
+     ]
+    ]
+   ],
+   [
+    "Machine",
+    [
+     [
+      "Attachment",
+      "2-teeth blade"
+     ],
+     [
+      "Dimensions, L x W x H",
+      "1910 x 637 x 426 mm"
+     ],
+     [
+      "Cutter dia",
+      "300 mm"
+     ],
+     [
+      "Operating weight",
+      "6.77 kg"
+     ]
+    ]
+   ],
+   [
+    "Fuel",
+    [
+     [
+      "Fuel",
+      "Unleaded petrol"
+     ],
+     [
+      "Fuel tank capacity (litres)",
+      "0.53 litre"
+     ]
+    ]
+   ]
+  ],
+  "hp": [
+   1.0,
+   1.0
+  ],
+  "old": "UMK425T U2ST",
+  "jobs": [
+   "land"
+  ],
+  "key": [
+   [
+    "Power",
+    "1 HP"
+   ],
+   [
+    "Displacement",
+    "25 cc"
+   ],
+   [
+    "Operating weight",
+    "6.77 kg"
+   ]
+  ]
+ },
+ "petrol-genset": {
+  "name": "Portable petrol genset",
+  "type": "KOEL portable genset, 2.1 to 4 kW",
+  "brand": "Kirloskar",
+  "category": "diesel-generators",
+  "group": "Portable and stationary gensets",
+  "image": "genset-petrol.webp",
+  "description": "A petrol generator on wheels for homes and shops, from 2.1 to 4 kW, with key start.",
+  "features": [],
+  "uses": [
+   "Homes",
+   "Shops"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rating",
+      "2.1 to 4 kW"
+     ],
+     [
+      "Rated / max. output",
+      "2100 / 2400 VA to 4000 / 5000 VA"
+     ],
+     [
+      "Fuel",
+      "Petrol"
+     ],
+     [
+      "Starting",
+      "Key start"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": null,
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Rating",
+    "2.1 to 4 kW"
+   ],
+   [
+    "Starting",
+    "Key start"
+   ]
+  ]
+ },
+ "diesel-genset": {
+  "name": "Portable diesel genset",
+  "type": "KOEL portable genset, 5 to 8 kW",
+  "brand": "Kirloskar",
+  "category": "diesel-generators",
+  "group": "Portable and stationary gensets",
+  "image": "genset-diesel.webp",
+  "description": "A diesel generator for longer daily running, from 5 to 8 kW, with push-button start from a controller.",
+  "features": [],
+  "uses": [
+   "Homes",
+   "Shops",
+   "Small sites"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rating",
+      "5 to 8 kW"
+     ],
+     [
+      "Fuel",
+      "Diesel"
+     ],
+     [
+      "Starting",
+      "Push button, from controller"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": null,
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Rating",
+    "5 to 8 kW"
+   ],
+   [
+    "Starting",
+    "Push button, from controller"
+   ]
+  ]
+ },
+ "air-cooled-genset": {
+  "name": "Air-cooled diesel genset",
+  "type": "KOEL stationary genset, 10 to 20 kW",
+  "brand": "Kirloskar",
+  "category": "diesel-generators",
+  "group": "Portable and stationary gensets",
+  "image": "genset-air-cooled.webp",
+  "description": "A fixed backup generator for shops, clinics and apartment blocks, from 10 to 20 kW. Runs on a Kirloskar engine tuned for low fuel use, with doorstep service cover.",
+  "features": [
+   "Low running cost, with OE2 engine technology",
+   "Low-maintenance Kirloskar engine",
+   "Doorstep service cover"
+  ],
+  "uses": [
+   "Shops and clinics",
+   "Apartment blocks",
+   "Offices"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rating",
+      "10 to 20 kW"
+     ],
+     [
+      "Fuel",
+      "Diesel"
+     ],
+     [
+      "Cooling",
+      "Air"
+     ],
+     [
+      "Starting",
+      "Push button, from controller"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": null,
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Rating",
+    "10 to 20 kW"
+   ],
+   [
+    "Starting",
+    "Push button, from controller"
+   ],
+   [
+    "Cooling",
+    "Air"
+   ]
+  ]
+ },
+ "water-cooled-genset": {
+  "name": "Water-cooled diesel genset",
+  "type": "KOEL stationary genset, 25 to 50 kW",
+  "brand": "Kirloskar",
+  "category": "diesel-generators",
+  "group": "Portable and stationary gensets",
+  "image": "genset-water-cooled.webp",
+  "description": "Backup power for factories and large buildings, from 25 to 50 kW. Runs on a Kirloskar engine, with push-button start and doorstep service cover.",
+  "features": [
+   "Low running cost, with OE2 engine technology",
+   "Low-maintenance Kirloskar engine",
+   "Doorstep service cover"
+  ],
+  "uses": [
+   "Factories",
+   "Large buildings"
+  ],
+  "specs": [
+   [
+    "Specifications",
+    [
+     [
+      "Rating",
+      "25 to 50 kW"
+     ],
+     [
+      "Fuel",
+      "Diesel"
+     ],
+     [
+      "Cooling",
+      "Water (air-cooled engines also available)"
+     ],
+     [
+      "Starting",
+      "Push button, from controller"
+     ]
+    ]
+   ]
+  ],
+  "hp": null,
+  "old": null,
+  "jobs": [
+   "backup"
+  ],
+  "key": [
+   [
+    "Rating",
+    "25 to 50 kW"
+   ],
+   [
+    "Starting",
+    "Push button, from controller"
+   ],
+   [
+    "Cooling",
+    "Water (air-cooled engines also available)"
+   ]
+  ]
+ }
+}
