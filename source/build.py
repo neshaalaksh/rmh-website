@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 HERE = Path(__file__).parent
-OUT = HERE.parent / "docs"
+OUT = HERE.parent
 load = lambda n: json.loads((HERE / "data" / n).read_text("utf-8"))
 SITE, CATS, NEEDS, STARTS, PRODUCTS = load("site.json"), load("categories.json"), load("needs.json"), load("starts.json"), load("products.json")
 e = lambda s: html.escape(str(s))
