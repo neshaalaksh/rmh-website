@@ -134,14 +134,14 @@ TERMS = [("24 months", "Warranty on the engine and alternator, or 5,000 running 
          ("CPCB IV+", "Built to meet the CPCB IV+ emission norms for generators.")]
 terms_list = '<ul class="facts">' + "".join(f"<li><b>{t}</b><p>{d}</p></li>" for t, d in TERMS) + '</ul><p class="fine">For Kirloskar stationary generators from 7.5 to 750 kVA. Once the set is installed, a service engineer comes to start it up and check it.</p>'
 
-# The Kirloskar certificate covers generators only. Its picture is cropped above the signature
+# The Kirloskar certificate covers generators only.
 LAPSED = datetime.date.today().isoformat() > SITE["certificate_until"]
 if LAPSED:
     print("REMINDER: the Kirloskar certificate has expired and is left out. Add the new picture and date (certificate_until in data/site.json).")
 def certificate(root):
     if LAPSED: return f'<section class="sec"><h2>Buying a Kirloskar generator</h2>{terms_list}</section>'
     until = datetime.date.fromisoformat(SITE["certificate_until"])
-    return f"""<section class="sec"><div class="cert"><figure>{img(root, "kirloskar-certificate.webp", "Top part of the Kirloskar Powergen certificate naming R. M. H. Corporation Agencies as an Authorized Sales Dealer")}</figure>
+    return f"""<section class="sec"><div class="cert"><figure>{img(root, "kirloskar-certificate.webp", "Kirloskar Powergen certificate naming R. M. H. Corporation Agencies as an Authorized Sales Dealer")}</figure>
 <div><h2>Certified by Kirloskar for generators</h2><p>Kirloskar Oil Engines names us as its Authorized Sales Dealer for generators from 2.8 kW to 1500 kVA. The certificate is valid up to {until.day} {until:%B %Y}.</p>{'<a class="more" href="pages/diesel-generators.html">See Kirloskar generators</a>' if not root else ""}</div></div>{terms_list}</section>"""
 
 # ---------- Home ----------
