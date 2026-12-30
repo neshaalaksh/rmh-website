@@ -15,7 +15,7 @@
   "ask":["What the engine will drive","The HP and RPM you need","Which way it must turn, seen from the flywheel","Hand start or electric start"],
   "terms":[["HS and ES","HS is hand start, with no starter motor. ES is electric start, from a 12 volt battery."],["Rotation","Most models turn anti-clockwise seen from the flywheel. The 143 RVR turns clockwise. Check this before replacing an engine."],["Continuous rating","The power the engine can give for long hours, not just for a short burst."]]},
  "diesel-generators": {"title":"Kirloskar generators","menu":"Generators","image":"genset-petrol.webp","brand":"Kirloskar",
-  "intro":"Backup power from 2.1 to 50 kW: portable sets for homes and shops, and fixed sets for apartments, offices and factories.",
+  "intro":"Backup power from 3 kW to 750 kVA: portable sets for homes and shops, and fixed sets for apartments, offices and factories.",
   "groups":["Portable and stationary gensets"],
   "ask":["What must keep running in a power cut","Any motors, pumps, lifts or air conditioners, with their HP or tonnage","How many hours you usually need","Where the set will stand"],
   "terms":[["kW and kVA","kW is the power your appliances use. kVA is the size of the generator, and is usually the larger number. Tell us your kW and we will match the kVA."],["Starting load","Motors draw several times their normal current when they start. A set that is only just big enough will struggle."],["Portable or stationary","Portable sets move on wheels or by hand. Stationary sets are fixed on a base and wired to your supply."]]},

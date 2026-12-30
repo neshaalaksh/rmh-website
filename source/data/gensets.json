@@ -1,0 +1,54 @@
+{
+  "air-cooled-genset": [
+    {"title": "", "rows": [
+      {"size": "7.5 kVA", "kw": "6", "phase": "Single or three phase", "model": "KG4-7.5SAS1", "engine": "10 HP, 1 cylinder, 0.95 litres", "tank": "50", "weight": "670", "dims": "1310 x 810 x 1600"},
+      {"size": "12.5 kVA", "kw": "10", "phase": "Single or three phase", "model": "KG4-12.5AS", "engine": "20.5 HP, 2 cylinders, 1.88 litres", "tank": "36", "weight": "922", "dims": "1807 x 1050 x 1408"},
+      {"size": "15 kVA", "kw": "12", "phase": "Single or three phase", "model": "KG4-15AS1", "engine": "20.5 HP, 2 cylinders, 1.88 litres", "tank": "32", "weight": "922", "dims": "1807 x 1050 x 1408"}
+    ]}
+  ],
+  "water-cooled-genset": [
+    {"title": "10 to 25 kVA", "rows": [
+      {"size": "10 kVA", "kw": "8", "phase": "Single or three phase", "model": "GK4-10WS", "engine": "14.08 HP, 2 cylinders, 1.09 litres", "tank": "28", "weight": "500", "dims": "1670 x 757 x 1050"},
+      {"size": "15 kVA", "kw": "12", "phase": "Single or three phase", "model": "GK4-15WS", "engine": "20.65 HP, 3 cylinders, 1.64 litres", "tank": "40", "weight": "560", "dims": "1940 x 905 x 1100"},
+      {"size": "20 kVA", "kw": "16", "phase": "Single or three phase", "model": "GK4-20WS", "engine": "25.21 HP, 3 cylinders, 1.64 litres", "tank": "40", "weight": "560", "dims": "1940 x 905 x 1100"},
+      {"size": "25 kVA", "kw": "20", "phase": "Single or three phase", "model": "GK4-25WS", "engine": "35.53 HP, 3 cylinders, 1.65 litres", "tank": "45", "weight": "610", "dims": "2129 x 950 x 1261"},
+      {"size": "25 kVA", "kw": "20", "phase": "Single or three phase", "model": "KG4-25WS1", "engine": "36 HP, 3 cylinders, 1.65 litres", "tank": "50", "weight": "780", "dims": "2330 x 950 x 1260"}
+    ]},
+    {"title": "30 to 58.5 kVA", "rows": [
+      {"size": "30 kVA", "kw": "24", "phase": "Single or three phase", "model": "KG4-30WS1", "engine": "42 HP, 3 cylinders, 3.57 litres", "tank": "72", "weight": "1040", "dims": "2500 x 950 x 1385"},
+      {"size": "35 kVA", "kw": "28", "phase": "Single or three phase", "model": "KG4-35SWS1", "engine": "42 HP, 3 cylinders, 3.57 litres", "tank": "72", "weight": "1040", "dims": "2500 x 950 x 1385"},
+      {"size": "40 kVA", "kw": "32", "phase": "Three phase", "model": "KG4-40WS1", "engine": "56 HP, 3 cylinders, 3.57 litres", "tank": "100", "weight": "1180", "dims": "2750 x 1050 x 1495"},
+      {"size": "45 kVA", "kw": "36", "phase": "Three phase", "model": "KG4-45SWS1", "engine": "56 HP, 3 cylinders, 3.57 litres", "tank": "100", "weight": "1180", "dims": "2750 x 1050 x 1495"},
+      {"size": "58.5 kVA", "kw": "46.8", "phase": "Three phase", "model": "KG4-58.5WS", "engine": "74 HP, 4 cylinders, 3.24 litres", "tank": "165", "weight": "1485", "dims": "2900 x 1100 x 1580"}
+    ]},
+    {"title": "82.5 to 250 kVA", "rows": [
+      {"size": "82.5 kVA", "kw": "66", "phase": "Three phase", "model": "KG4-82.5WS1", "engine": "105 HP, 4 cylinders, 4.76 litres", "tank": "200", "weight": "1860", "dims": "3200 x 1350 x 1595"},
+      {"size": "100 kVA", "kw": "80", "phase": "Three phase", "model": "KG4-100WS1", "engine": "156 HP, 4 cylinders, 4.32 litres", "tank": "230", "weight": "2230", "dims": "3200 x 1350 x 1796"},
+      {"size": "125 kVA", "kw": "100", "phase": "Three phase", "model": "KG4-125WS1", "engine": "156 HP, 4 cylinders, 4.32 litres", "tank": "230", "weight": "2260", "dims": "3200 x 1350 x 1796"},
+      {"size": "160 kVA", "kw": "128", "phase": "Three phase", "model": "KG4-160WS11", "engine": "200 HP, 6 cylinders, 6.48 litres", "tank": "400", "weight": "3050", "dims": "4200 x 1450 x 1900"},
+      {"size": "200 kVA", "kw": "160", "phase": "Three phase", "model": "KG4-200WS1", "engine": "250 HP, 6 cylinders, 6.48 litres", "tank": "400", "weight": "3150", "dims": "4200 x 1450 x 1900"},
+      {"size": "250 kVA", "kw": "200", "phase": "Three phase", "model": "KG4-250WS1", "engine": "310 HP, 6 cylinders, 8.86 litres", "tank": "600", "weight": "4100", "dims": "4750 x 1700 x 2005"},
+      {"size": "250 kVA, compact", "kw": "200", "phase": "Three phase", "model": "KG4-250WS2", "engine": "310 HP, 6 cylinders, 6.48 litres", "tank": "400", "weight": "3170", "dims": "4200 x 1450 x 1900"}
+    ]},
+    {"title": "320 to 750 kVA", "rows": [
+      {"size": "320 kVA", "kw": "256", "phase": "Three phase", "model": "KG4-320WS1", "engine": "380 HP, 6 cylinders, 8.86 litres", "tank": "600", "weight": "4200", "dims": "4750 x 1700 x 2005"},
+      {"size": "400 kVA", "kw": "320", "phase": "Three phase", "model": "KG4-400WS11", "engine": "490 HP, 8 cylinders, 15.92 litres", "tank": "850", "weight": "6415", "dims": "5575 x 2125 x 2610"},
+      {"size": "500 kVA", "kw": "400", "phase": "Three phase", "model": "KG4-500WS", "engine": "608 HP, 8 cylinders, 15.92 litres", "tank": "850", "weight": "6435", "dims": "5575 x 2125 x 2610"},
+      {"size": "625 kVA", "kw": "500", "phase": "Three phase", "model": "KG4-625WS", "engine": "763 HP, 10 cylinders, 19.9 litres", "tank": "990", "weight": "8370", "dims": "6500 x 2125 x 2710"},
+      {"size": "750 kVA", "kw": "600", "phase": "Three phase", "model": "KG4-750WS", "engine": "900.6 HP, 12 cylinders, 23.88 litres", "tank": "990", "weight": "9100", "dims": "6800 x 2300 x 2715"}
+    ]}
+  ],
+  "petrol-genset": [
+    {"title": "", "rows": [
+      {"size": "3 kW", "model": "KG4-PP-3AS", "engine": "5.5 HP, 196 cc", "tank": "12.5", "fuel": ["1.62", "1.3", "1"], "weight": "83", "dims": "820 x 480 x 630"},
+      {"size": "5 kW", "model": "KG4-PP-5AS", "engine": "8.8 HP, 389 cc", "tank": "12.5", "fuel": ["2.83", "2.37", "1.88"], "weight": "150", "dims": "1040 x 550 x 685"}
+    ]}
+  ],
+  "diesel-genset": [
+    {"title": "", "rows": [
+      {"size": "3.5 kVA", "model": "KG4-P-3.5AS", "engine": "7.47 HP, 418 cc", "tank": "12.5", "fuel": ["1.11", "0.93", "0.78"], "weight": "170", "dims": "950 x 595 x 855"},
+      {"size": "5.5 kVA", "model": "KG4-P-5.5AS", "engine": "7.47 HP, 418 cc", "tank": "12.5", "fuel": ["1.69", "1.36", "1.07"], "weight": "170", "dims": "950 x 595 x 855"},
+      {"size": "7.5 kVA", "model": "KG4-P-7.5AS", "engine": "9.8 HP, 519 cc", "tank": "26", "fuel": ["2.0", "1.7", "1.1"], "weight": "220", "dims": "1135 x 730 x 860"}
+    ]}
+  ]
+}

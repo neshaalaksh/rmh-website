@@ -2,7 +2,7 @@
  "irrigate": ["Irrigate a field","Diesel pumpsets, borewell pumps and petrol pumps","supermono-water-cooled-pumpset.webp"],
  "home-water": ["Get water to a home or building","Tank filling, borewells and steady tap pressure","mini-series.webp"],
  "drain": ["Drain a site or basement","Pumps for mud, sewage and flood water","eterna-series-cw-three-phase.webp"],
- "backup": ["Keep the power on","Generators from 750 VA to 50 kW","eu30is.webp"],
+ "backup": ["Keep the power on","Generators from 750 VA to 750 kVA","eu30is.webp"],
  "land": ["Till, weed and clear land","Tillers and brush cutters","fj500.webp"],
  "engine": ["Drive a machine","Diesel engines from 6 to 32 HP","da20-20hp.webp"],
  "factory": ["Run a factory process","High pressure, stainless and vacuum pumps","dv-40-50-motor-coupled-pump.webp"],

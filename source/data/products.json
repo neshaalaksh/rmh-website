@@ -6468,12 +6468,12 @@
  },
  "petrol-genset": {
   "name": "Portable petrol genset",
-  "type": "KOEL portable genset, 2.1 to 4 kW",
+  "type": "Sentinel portable genset, 3 and 5 kW",
   "brand": "Kirloskar",
   "category": "diesel-generators",
   "group": "Portable and stationary gensets",
   "image": "genset-petrol.webp",
-  "description": "A petrol generator on wheels for homes and shops, from 2.1 to 4 kW, with key start.",
+  "description": "A petrol generator on wheels for homes and shops, in 3 kW and 5 kW, with electric or pull start.",
   "features": [],
   "uses": [
    "Homes",
@@ -6484,20 +6484,24 @@
     "Specifications",
     [
      [
-      "Rating",
-      "2.1 to 4 kW"
-     ],
-     [
-      "Rated / max. output",
-      "2100 / 2400 VA to 4000 / 5000 VA"
-     ],
-     [
       "Fuel",
       "Petrol"
      ],
      [
       "Starting",
-      "Key start"
+      "Electric or pull start"
+     ],
+     [
+      "Output",
+      "230 V, single phase, 50 Hz"
+     ],
+     [
+      "Sound level",
+      "Under 86 dB (sound power)"
+     ],
+     [
+      "Emission norms",
+      "CPCB IV+"
      ]
     ]
    ]
@@ -6509,23 +6513,31 @@
   ],
   "key": [
    [
-    "Rating",
-    "2.1 to 4 kW"
+    "Sizes",
+    "3 and 5 kW"
    ],
    [
     "Starting",
-    "Key start"
+    "Electric or pull start"
+   ],
+   [
+    "Fuel tank",
+    "12.5 litres"
+   ],
+   [
+    "Weight",
+    "From 83 kg"
    ]
   ]
  },
  "diesel-genset": {
   "name": "Portable diesel genset",
-  "type": "KOEL portable genset, 5 to 8 kW",
+  "type": "Sentinel portable genset, 3.5 to 7.5 kVA",
   "brand": "Kirloskar",
   "category": "diesel-generators",
   "group": "Portable and stationary gensets",
   "image": "genset-diesel.webp",
-  "description": "A diesel generator for longer daily running, from 5 to 8 kW, with push-button start from a controller.",
+  "description": "A portable diesel generator for longer daily running, in 3.5, 5.5 and 7.5 kVA, with electric start.",
   "features": [],
   "uses": [
    "Homes",
@@ -6537,16 +6549,24 @@
     "Specifications",
     [
      [
-      "Rating",
-      "5 to 8 kW"
-     ],
-     [
       "Fuel",
       "Diesel"
      ],
      [
       "Starting",
-      "Push button, from controller"
+      "Electric"
+     ],
+     [
+      "Output",
+      "230 V, single phase, 50 Hz"
+     ],
+     [
+      "Sound level",
+      "Under 75 dB(A)"
+     ],
+     [
+      "Emission norms",
+      "CPCB IV+"
      ]
     ]
    ]
@@ -6558,23 +6578,31 @@
   ],
   "key": [
    [
-    "Rating",
-    "5 to 8 kW"
+    "Sizes",
+    "3.5 to 7.5 kVA"
    ],
    [
     "Starting",
-    "Push button, from controller"
+    "Electric"
+   ],
+   [
+    "Fuel tank",
+    "12.5 to 26 litres"
+   ],
+   [
+    "Weight",
+    "From 170 kg"
    ]
   ]
  },
  "air-cooled-genset": {
   "name": "Air-cooled diesel genset",
-  "type": "KOEL stationary genset, 10 to 20 kW",
+  "type": "Stationary genset, 7.5 to 15 kVA",
   "brand": "Kirloskar",
   "category": "diesel-generators",
   "group": "Portable and stationary gensets",
   "image": "genset-air-cooled.webp",
-  "description": "A fixed backup generator for shops, clinics and apartment blocks, from 10 to 20 kW. Runs on a Kirloskar engine tuned for low fuel use, with doorstep service cover.",
+  "description": "A fixed backup generator for shops, clinics and apartment blocks, from 7.5 to 15 kVA. The air-cooled engine has no radiator or coolant to look after.",
   "features": [
    "Low running cost, with OE2 engine technology",
    "Low-maintenance Kirloskar engine",
@@ -6590,10 +6618,6 @@
     "Specifications",
     [
      [
-      "Rating",
-      "10 to 20 kW"
-     ],
-     [
       "Fuel",
       "Diesel"
      ],
@@ -6603,7 +6627,27 @@
      ],
      [
       "Starting",
-      "Push button, from controller"
+      "Electric, 12 V battery"
+     ],
+     [
+      "Output",
+      "230 V single phase or 415 V three phase, 50 Hz"
+     ],
+     [
+      "Engine speed",
+      "1500 rpm"
+     ],
+     [
+      "Oil change",
+      "Every 500 hours"
+     ],
+     [
+      "Sound level",
+      "Under 75 dB(A) at 1 metre, with canopy"
+     ],
+     [
+      "Emission norms",
+      "CPCB IV+"
      ]
     ]
    ]
@@ -6615,33 +6659,39 @@
   ],
   "key": [
    [
-    "Rating",
-    "10 to 20 kW"
+    "Sizes",
+    "7.5 to 15 kVA"
    ],
    [
-    "Starting",
-    "Push button, from controller"
+    "Supply",
+    "Single or three phase"
    ],
    [
     "Cooling",
     "Air"
+   ],
+   [
+    "Sound at 1 metre",
+    "Under 75 dB(A)"
    ]
   ]
  },
  "water-cooled-genset": {
   "name": "Water-cooled diesel genset",
-  "type": "KOEL stationary genset, 25 to 50 kW",
+  "type": "Stationary genset, 10 to 750 kVA",
   "brand": "Kirloskar",
   "category": "diesel-generators",
   "group": "Portable and stationary gensets",
   "image": "genset-water-cooled.webp",
-  "description": "Backup power for factories and large buildings, from 25 to 50 kW. Runs on a Kirloskar engine, with push-button start and doorstep service cover.",
+  "description": "Backup power for apartments, hospitals, factories and large buildings, from 10 to 750 kVA, in a sound-reducing canopy.",
   "features": [
    "Low running cost, with OE2 engine technology",
    "Low-maintenance Kirloskar engine",
    "Doorstep service cover"
   ],
   "uses": [
+   "Apartments and offices",
+   "Hospitals and hotels",
    "Factories",
    "Large buildings"
   ],
@@ -6650,20 +6700,36 @@
     "Specifications",
     [
      [
-      "Rating",
-      "25 to 50 kW"
-     ],
-     [
       "Fuel",
       "Diesel"
      ],
      [
       "Cooling",
-      "Water (air-cooled engines also available)"
+      "Water"
      ],
      [
       "Starting",
-      "Push button, from controller"
+      "Electric, 12 V battery, or 24 V on the largest sets"
+     ],
+     [
+      "Output",
+      "Single or three phase up to 35 kVA, 415 V three phase above that, 50 Hz"
+     ],
+     [
+      "Engine speed",
+      "1500 rpm"
+     ],
+     [
+      "Oil change",
+      "Every 500 hours"
+     ],
+     [
+      "Sound level",
+      "Under 75 dB(A) at 1 metre, with canopy"
+     ],
+     [
+      "Emission norms",
+      "CPCB IV+"
      ]
     ]
    ]
@@ -6675,16 +6741,20 @@
   ],
   "key": [
    [
-    "Rating",
-    "25 to 50 kW"
+    "Sizes",
+    "10 to 750 kVA"
    ],
    [
-    "Starting",
-    "Push button, from controller"
+    "Supply",
+    "Single or three phase"
    ],
    [
     "Cooling",
-    "Water (air-cooled engines also available)"
+    "Water"
+   ],
+   [
+    "Sound at 1 metre",
+    "Under 75 dB(A)"
    ]
   ]
  }

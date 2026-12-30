@@ -67,3 +67,6 @@ if (window.RMH_WHATSAPP) {
   chat.addEventListener('click', e => { if (touch.matches && !chat.classList.contains('on')) { e.preventDefault(); chat.classList.add('on'); } else chat.classList.remove('on'); });
   document.addEventListener('click', e => { if (!chat.contains(e.target)) chat.classList.remove('on'); });
 }
+
+// Generator sizes: phones start with only the first range open, so the page stays short
+if (matchMedia('(max-width:900px)').matches) $$('.sizes details').slice(1).forEach(d => d.open = false);

@@ -115,7 +115,7 @@ def page(path, title, desc, body, image=None, ld=None, cls=""):
 
 def card(root, h, level="h3"):
     p = PRODUCTS[h]
-    words = " ".join([p["name"], p["type"], p["brand"], p["group"], p.get("old") or "", " ".join(p["uses"])]).lower()
+    words = " ".join([p["name"], p["type"], p["brand"], p["group"], p.get("old") or "", " ".join(p["uses"]), *(f'{r["size"]} {r["model"]}' for g in GENSETS.get(h, []) for r in g["rows"])]).lower()
     hp = f' data-hp="{p["hp"][0]:g},{p["hp"][1]:g}"' if p["hp"] else ""
     return (f'<a class="card" href="{root}products/{h}.html" data-cat="{p["category"]}" data-brand="{p["brand"]}" data-jobs="{" ".join(p["jobs"])}"{hp} data-words="{e(words)}">'
             f'{pic(root, p["image"])}<{level}>{e(p["name"])}</{level}><p>{e(p["type"])}</p></a>')
@@ -144,6 +144,29 @@ def certificate(root):
     return f"""<section class="sec"><div class="cert"><figure>{img(root, "kirloskar-certificate.webp", "Kirloskar Powergen certificate naming R. M. H. Corporation Agencies as an Authorized Sales Dealer")}</figure>
 <div><h2>Certified by Kirloskar for generators</h2><p>Kirloskar Oil Engines names us as its Authorized Sales Dealer for generators from 2.8 kW to 1500 kVA. The certificate is valid up to {until.day} {until:%B %Y}.</p>{'<a class="more" href="pages/diesel-generators.html">See Kirloskar generators</a>' if not root else ""}</div></div>{terms_list}</section>"""
 
+NOTE = "<p class=\"note\">Manufacturer's figures, which can change without notice. We will confirm them before you order.</p>"
+# Every Kirloskar generator size, from the maker's catalogues (data/gensets.json)
+GENSETS = json.loads((HERE / "data/gensets.json").read_text("utf-8"))
+def sizes(h):
+    if h not in GENSETS: return ""
+    small = "fuel" in GENSETS[h][0]["rows"][0]
+    cols = [("model", "Model"), *([] if small else [("phase", "Supply")]), ("engine", "Engine"), ("tank", "Fuel tank"), *([("fuel", "Fuel used an hour")] if small else []), ("weight", "Weight"), ("dims", "Length x width x height")]
+    def cell(k, r):
+        v = r[k]
+        if k == "tank": return f"{v} litres"
+        if k == "weight": return f"{int(v):,} kg"
+        if k == "dims": return f"{v} mm"
+        if k == "fuel": return f"{v[0]} litres at full load<br>{v[2]} litre{'' if v[2] == '1' else 's'} at half load"
+        return e(v)
+    kw = lambda r: f"<small>{e(r['kw'])} kW</small>" if "kw" in r else ""
+    out = ""
+    for g in GENSETS[h]:
+        rows = "".join(f'<tr><th scope="row">{e(r["size"])}{kw(r)}</th>' + "".join(f'<td data-k="{t}">{cell(k, r)}</td>' for k, t in cols) + "</tr>" for r in g["rows"])
+        table = f'<table><thead><tr><th scope="col">Size</th>{"".join(f"<th scope=col>{t}</th>" for _, t in cols)}</tr></thead><tbody>{rows}</tbody></table>'
+        out += f'<details open><summary><h3>{g["title"]}</h3></summary>{table}</details>' if g["title"] else table
+    note = "Weights are approximate." if small else "Weights are approximate, with canopy, oil and coolant but without fuel. Sizes are prime ratings." + (" The compact 250 kVA set has no overload capacity, and overload on the 35 and 45 kVA sets is limited." if h == "water-cooled-genset" else "")
+    return f'<section class="sizes"><h2>Every size, in detail</h2>{out}<p class="note">{note} From Kirloskar\'s catalogues, which can change. We will confirm the figures before you order.</p></section>'
+
 # ---------- Home ----------
 # Order: who we are, the brands, why choose us, reviews, every range with its groups, common jobs with a first choice, how buying works, then the shop.
 MAKERS = [("Kirloskar", "Pumps, diesel engines, generators and K-Oil, for farms, buildings and factories."),
@@ -154,7 +177,7 @@ def tile(s, c):
     groups = "".join(f'<li><a href="pages/{s}.html#{slug(g)}">{g}</a></li>' for g in c["groups"]) if len(c["groups"]) > 1 else f'<li>{HOME_LINE[s]}</li>'
     return f'<li><a class="face" href="pages/{s}.html">{stand(HOME_PICTURE.get(s, c["image"]))}<h3>{c["title"]}</h3></a><ul>{groups}</ul></li>'
 HOME_PICTURE = {"honda-products": "fj500.webp"}  # the quiet generator already appears under common jobs
-HOME_LINE = {"industrial-engines": "Air-cooled diesel, 12 to 32 HP", "diesel-generators": "Portable and stationary, 2.1 to 50 kW", "oil": "Engine, gear, axle and hydraulic oils"}
+HOME_LINE = {"industrial-engines": "Air-cooled diesel, 12 to 32 HP", "diesel-generators": "Portable and stationary, 3 kW to 750 kVA", "oil": "Engine, gear, axle and hydraulic oils"}
 ranges = "".join(tile(s, c) for s, c in CATS.items())
 starts = "".join(f'<li><a href="products/{h}.html">{stand(PRODUCTS[h]["image"])}<span><h3>{t}</h3><p>{d}</p><b>{"Honda " if PRODUCTS[h]["brand"] == "Honda" else ""}{e(PRODUCTS[h]["name"])}</b></span></a></li>' for t, h, d in STARTS)
 ICON = lambda d: f'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
@@ -240,7 +263,8 @@ f"""<section class="ph1">{big(p["image"], p["name"])}
 <div><nav class="crumbs" aria-label="Breadcrumb"><a href="{R}pages/{s}.html">{c["title"]}</a></nav><h1>{e(p["name"])}</h1><p class="k">{p["brand"]}. {e(p["type"])}.</p><p class="lead">{e(p["description"])}</p>
 <div class="row"><a class="btn" href="{R}pages/contact.html">Ask about this</a>{whatsapp(p["name"])}</div></div></section>
 <dl class="bar">{key}</dl>
-<section class="spec"><div><h2>Specifications</h2>{tables}<p class="note">Manufacturer's figures, which can change without notice. We will confirm them before you order.</p></div><div class="side">{side}{ready(c)}</div></section>
+{sizes(h)}
+<section class="spec"><div><h2>Specifications</h2>{tables}{"" if h in GENSETS else NOTE}</div><div class="side">{side}{ready(c)}</div></section>
 {f'<section class="group"><h2>What comes with it</h2>{terms_list}</section>' if h in ("air-cooled-genset", "water-cooled-genset") else ""}{more}""", p["image"], cls="page product", ld=
         {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "brand": {"@type": "Brand", "name": p["brand"]}, "description": p["description"], "image": f'{SITE["domain"]}/img/{p["image"]}', "url": f'{SITE["domain"]}/products/{h}'})
 
@@ -265,7 +289,7 @@ f.write_text(re.sub(r'(href|src)="(?!/|#|http|tel|mailto)', r'\1="/', f.read_tex
 
 # ---------- Assets, sitemap, redirects from the old addresses ----------
 shutil.copytree(HERE / "static", OUT, dirs_exist_ok=True)
-find = [[h, p["name"], f'{p["brand"]}. {p["type"]}', " ".join([p["name"], p["type"], p["brand"], p["group"], p.get("old") or "", " ".join(p["uses"])]).lower()] for h, p in PRODUCTS.items()]
+find = [[h, p["name"], f'{p["brand"]}. {p["type"]}', " ".join([p["name"], p["type"], p["brand"], p["group"], p.get("old") or "", " ".join(p["uses"]), *(f'{r["size"]} {r["model"]}' for g in GENSETS.get(h, []) for r in g["rows"])]).lower()] for h, p in PRODUCTS.items()]
 (OUT / "search.js").write_text(f"window.RMH_WHATSAPP = '{SITE['whatsapp']}';\n" + "window.RMH_SEARCH = " + json.dumps(find, ensure_ascii=False, separators=(",", ":")) + ";\n", "utf-8")
 paths = [""] + [f"pages/{s}" for s in ["products", *CATS, "about", "contact"]] + [f"products/{h}" for h in PRODUCTS]
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'<url><loc>{SITE["domain"]}/{p}</loc></url>\n' for p in paths) + "</urlset>\n")
