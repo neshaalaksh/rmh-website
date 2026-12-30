@@ -127,15 +127,22 @@ slug = lambda s: re.sub(r"[^a-z]+", "-", s.lower()).strip("-")
 STORE = {"@context": "https://schema.org", "@type": "Store", "name": SITE["name"], "url": SITE["domain"], "telephone": "+91" + SITE["phone"], "email": SITE["email"], "vatID": SITE["gstin"], "foundingDate": "1942", "openingHours": SITE["hours_schema"],
          "address": {"@type": "PostalAddress", "streetAddress": SITE["address"][0], "addressLocality": "Tiruchirappalli", "addressRegion": "Tamil Nadu", "postalCode": "620002", "addressCountry": "IN"}}
 
+# Our standard terms for Kirloskar stationary sets, 7.5 to 750 kVA. They do not cover portable sets, or other brands
+TERMS = [("24 months", "Warranty on the engine and alternator, or 5,000 running hours, whichever comes first."),
+         ("5 years", "Kirloskar's 5C warranty on five critical components, with regular authorised service. Conditions apply."),
+         ("1 to 2 weeks", "Usual delivery after your order and advance. We confirm the date when you order."),
+         ("CPCB IV+", "Built to meet the CPCB IV+ emission norms for generators.")]
+terms_list = '<ul class="facts">' + "".join(f"<li><b>{t}</b><p>{d}</p></li>" for t, d in TERMS) + '</ul><p class="fine">For Kirloskar stationary generators from 7.5 to 750 kVA. Once the set is installed, a service engineer comes to start it up and check it.</p>'
+
 # The Kirloskar certificate covers generators only. Its picture is cropped above the signature
 LAPSED = datetime.date.today().isoformat() > SITE["certificate_until"]
 if LAPSED:
     print("REMINDER: the Kirloskar certificate has expired and is left out. Add the new picture and date (certificate_until in data/site.json).")
 def certificate(root):
-    if LAPSED: return ""
+    if LAPSED: return f'<section class="sec"><h2>Buying a Kirloskar generator</h2>{terms_list}</section>'
     until = datetime.date.fromisoformat(SITE["certificate_until"])
     return f"""<section class="sec"><div class="cert"><figure>{img(root, "kirloskar-certificate.webp", "Top part of the Kirloskar Powergen certificate naming R. M. H. Corporation Agencies as an Authorized Sales Dealer")}</figure>
-<div><h2>Certified by Kirloskar for generators</h2><p>Kirloskar Oil Engines names us as its Authorized Sales Dealer for generators from 2.8 kW to 1500 kVA. The certificate is valid up to {until.day} {until:%B %Y}.</p>{'<a class="more" href="pages/diesel-generators.html">See Kirloskar generators</a>' if not root else ""}</div></div></section>"""
+<div><h2>Certified by Kirloskar for generators</h2><p>Kirloskar Oil Engines names us as its Authorized Sales Dealer for generators from 2.8 kW to 1500 kVA. The certificate is valid up to {until.day} {until:%B %Y}.</p>{'<a class="more" href="pages/diesel-generators.html">See Kirloskar generators</a>' if not root else ""}</div></div>{terms_list}</section>"""
 
 # ---------- Home ----------
 # Order: who we are, the brands, why choose us, reviews, every range with its groups, common jobs with a first choice, how buying works, then the shop.
@@ -234,7 +241,7 @@ f"""<section class="ph1">{big(p["image"], p["name"])}
 <div class="row"><a class="btn" href="{R}pages/contact.html">Ask about this</a>{whatsapp(p["name"])}</div></div></section>
 <dl class="bar">{key}</dl>
 <section class="spec"><div><h2>Specifications</h2>{tables}<p class="note">Manufacturer's figures, which can change without notice. We will confirm them before you order.</p></div><div class="side">{side}{ready(c)}</div></section>
-{more}""", p["image"], cls="page product", ld=
+{f'<section class="group"><h2>What comes with it</h2>{terms_list}</section>' if h in ("air-cooled-genset", "water-cooled-genset") else ""}{more}""", p["image"], cls="page product", ld=
         {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "brand": {"@type": "Brand", "name": p["brand"]}, "description": p["description"], "image": f'{SITE["domain"]}/img/{p["image"]}', "url": f'{SITE["domain"]}/products/{h}'})
 
 # ---------- About ----------
