@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the RMH website. Run: python3 build.py   Output: ../site   (needs only Python 3)"""
-import html, json, re, shutil
+import hashlib, html, json, re, shutil
 from pathlib import Path
 from urllib.parse import quote
 
@@ -269,4 +269,10 @@ else if (a === 'blogs') location.replace('/');
 </script>
 """
 f.write_text(f.read_text("utf-8").replace("</head>", go + "</head>", 1), "utf-8")
+# Browsers keep files for ten minutes. Each link carries a mark made from the file's contents, so a changed file is always fetched afresh with its page
+def mark(m):
+    name = m[2].replace("../", "").lstrip("/")
+    return f'{m[1]}="{m[2]}?v={hashlib.sha256((OUT / name).read_bytes()).hexdigest()[:8]}"'
+for f in [OUT / "index.html", OUT / "404.html", *(OUT / "pages").glob("*.html"), *(OUT / "products").glob("*.html")]:
+    f.write_text(re.sub(r'\b(src|href)="((?:\.\./|/)*(?:styles\.css|site\.js|search\.js|img/[^"?]+))"', mark, f.read_text("utf-8")), "utf-8")
 print(f"Built {len(list(OUT.rglob('*.html')))} pages in {OUT}")
