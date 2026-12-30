@@ -128,7 +128,7 @@ STORE = {"@context": "https://schema.org", "@type": "Store", "name": SITE["name"
          "address": {"@type": "PostalAddress", "streetAddress": SITE["address"][0], "addressLocality": "Tiruchirappalli", "addressRegion": "Tamil Nadu", "postalCode": "620002", "addressCountry": "IN"}}
 
 # ---------- Home ----------
-# Order: who we are, every range with its groups, common jobs with a first choice, who stands behind it, then contact.
+# Order: who we are, why choose us, reviews, every range with its groups, common jobs with a first choice, who stands behind it, then contact.
 MAKERS = [("Kirloskar", "Pumps, diesel engines, generators and K-Oil, for farms, buildings and factories."),
           ("Honda", "Light, quiet petrol machines you can carry, for homes, shops and small farms."),
           ("Eicher", "Air-cooled diesel engines from 12 to 32 HP, for long hours in high heat.")]
@@ -140,16 +140,30 @@ HOME_PICTURE = {"honda-products": "fj500.webp"}  # the quiet generator already a
 HOME_LINE = {"industrial-engines": "Air-cooled diesel, 12 to 32 HP", "diesel-generators": "Portable and stationary, 2.1 to 50 kW", "oil": "Engine, gear, axle and hydraulic oils"}
 ranges = "".join(tile(s, c) for s, c in CATS.items())
 starts = "".join(f'<li><a href="products/{h}.html">{stand(PRODUCTS[h]["image"])}<span><h3>{t}</h3><p>{d}</p><b>{"Honda " if PRODUCTS[h]["brand"] == "Honda" else ""}{e(PRODUCTS[h]["name"])}</b></span></a></li>' for t, h, d in STARTS)
+ICON = lambda d: f'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
+WHY = [('<path d="M12 3l7.5 2.8v5.4c0 4.6-3 7.9-7.5 9.8-4.5-1.9-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.7 12l2.3 2.3 4.4-4.6"/>', "Authorised dealer", "For Kirloskar, Honda and Eicher, across every range we sell."),
+       ('<path d="M4 10v10h16V10M3 9.5L5 4h14l2 5.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 20v-5h4v5"/>', "Here since 1942", "More than 80 years of supplying farms, homes, builders and factories."),
+       ('<path d="M12 3l8 4.3v9.4L12 21l-8-4.3V7.300zM4 7.300l8 4.4 8-4.400M12 11.700V21M8 5.200l8 4.3"/>', "Genuine equipment", "Sourced through the manufacturers, with delivery planned around your work."),
+       ('<path d="M14.5 6.500a4.5 4.5 0 0 1 5.6-1.100L17 8.500l.6 2 2 .6 3-3a4.5 4.5 0 0 1-6.2 5.500L8.5 21a2.1 2.1 0 0 1-3-3l7.6-7.700a4.5 4.5 0 0 1 1.4-3.800z" transform="translate(-1.5)"/>', "Help after the sale", "Ask us about service, paperwork or any technical question.")]
+why = "".join(f'<li><i>{ICON(d)}</i><h3>{t}</h3><p>{x}</p></li>' for d, t, x in WHY)
+# Google reviews: only real ones, copied word for word. Update the rating and count in data/reviews.json now and then.
+REV = json.loads((HERE / "data/reviews.json").read_text("utf-8"))
+STAR = '<path d="M{x} 1.5l3.1 6.300 6.900 1-5 4.900 1.200 6.900-6.200-3.300-6.200 3.300 1.200-6.900-5-4.900 6.900-1z"/>'
+stars = "".join(STAR.format(x=12 + 26 * i) for i in range(5))
+quotes = "".join(f'<blockquote><p>“{e(q["text"])}”</p><cite>{e(q["name"])}, on Google</cite></blockquote>' for q in REV["quotes"])
+reviews = f"""<section class="sec"><div class="said"><div class="score"><h2>What our customers say</h2><p><b>{REV["rating"]}</b><span><svg viewBox="0 0 128 22" width="128" height="22" aria-hidden="true"><defs><clipPath id="lit"><rect width="{128 * REV["rating"] / 5:.1f}" height="22"/></clipPath></defs><g fill="#ffffff38">{stars}</g><g fill="#e2b45f" clip-path="url(#lit)">{stars}</g></svg>out of 5, from {REV["count"]} Google reviews</span></p></div>
+<div>{quotes}<a class="more" href="{MAP}" target="_blank" rel="noopener">Read all reviews on Google</a></div></div></section>"""
 makers = "".join(f'<li>{img("", f"brand-{b.lower()}.webp", b)}<p>{t}</p></li>' for b, t in MAKERS)
 page("index.html", "RMH Corporation Agencies | Pumps, engines and generators in Tiruchirappalli",
      "Authorised dealer for Kirloskar, Honda and Eicher in Tiruchirappalli since 1942. Pumps, diesel engines, generators, tillers and engine oil.",
 f"""<section class="hero">{img("", "steel.webp", "Close view of a diesel engine", True)}<div><h1>Pumps, engines and generators, since 1942.</h1>
 <p>Authorised dealer for Kirloskar, Honda and Eicher in Tiruchirappalli.</p>
 <a class="btn" href="pages/products.html">See all products</a></div></section>
+<section class="sec"><h2>Why choose us</h2><ul class="why">{why}</ul></section>
+{reviews}
 <section class="sec"><div class="top-line"><h2>What we supply</h2><a class="more" href="pages/products.html">See all products</a></div><ul class="ranges">{ranges}</ul></section>
 <section class="sec"><h2>Common jobs, and where to start</h2><ul class="starts">{starts}</ul></section>
-<section class="sec" id="about"><h2>We have supplied Tiruchirappalli's farms, homes, builders and factories since 1942.</h2><ul class="makers">{makers}</ul>
-<p class="promise">We are an authorised dealer for every brand we carry. Equipment comes through the manufacturers, delivery is planned around your work, and we help with service and paperwork after the sale.</p></section>
+<section class="sec" id="about"><h2>The brands we carry</h2><ul class="makers">{makers}</ul></section>
 <section class="close"><h2>Not sure which one you need?</h2><p>Tell us the job. We will help you choose.</p><a class="btn" href="pages/contact.html">Ask us</a></section>""", "steel.webp", STORE, "home")
 
 # ---------- All products ----------
