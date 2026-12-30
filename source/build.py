@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the RMH website. Run: python3 build.py   Output: ../site   (needs only Python 3)"""
-import hashlib, html, json, re, shutil
+import datetime, hashlib, html, json, re, shutil
 from pathlib import Path
 from urllib.parse import quote
 
@@ -103,7 +103,7 @@ def page(path, title, desc, body, image=None, ld=None, cls=""):
 <footer><div><p>{e(SITE['name'])}<br>{"<br>".join(map(e, SITE['address']))}</p><p><a href="{MAP}" target="_blank" rel="noopener">Directions</a></p></div>
 <div>{"".join(f'<a href="{root}pages/{s}.html">{c["title"]}</a>' for s, c in CATS.items())}</div>
 <div><a href="{TEL}">{SHOWN}</a>{MAIL}<a href="{root}pages/contact.html">Contact us</a></div>
-<p class="copy">© <span data-year>2026</span> {e(SITE['name'])}. Brand names and logos belong to their owners.</p></footer>
+<p class="copy">© <span data-year>2026</span> {e(SITE['name'])}. GST number {SITE["gstin"]}. Brand names and logos belong to their owners.</p></footer>
 <script src="{root}search.js" defer></script>
 <script src="{root}site.js" defer></script>
 </body>
@@ -124,8 +124,18 @@ def ready(c):
     return f'<aside><h2>Before you ask us</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in c["ask"])}</ul></aside>'
 
 slug = lambda s: re.sub(r"[^a-z]+", "-", s.lower()).strip("-")
-STORE = {"@context": "https://schema.org", "@type": "Store", "name": SITE["name"], "url": SITE["domain"], "telephone": "+91" + SITE["phone"], "foundingDate": "1942", "openingHours": SITE["hours_schema"],
+STORE = {"@context": "https://schema.org", "@type": "Store", "name": SITE["name"], "url": SITE["domain"], "telephone": "+91" + SITE["phone"], "email": SITE["email"], "vatID": SITE["gstin"], "foundingDate": "1942", "openingHours": SITE["hours_schema"],
          "address": {"@type": "PostalAddress", "streetAddress": SITE["address"][0], "addressLocality": "Tiruchirappalli", "addressRegion": "Tamil Nadu", "postalCode": "620002", "addressCountry": "IN"}}
+
+# The Kirloskar certificate covers generators only. Its picture is cropped above the signature
+LAPSED = datetime.date.today().isoformat() > SITE["certificate_until"]
+if LAPSED:
+    print("REMINDER: the Kirloskar certificate has expired and is left out. Add the new picture and date (certificate_until in data/site.json).")
+def certificate(root):
+    if LAPSED: return ""
+    until = datetime.date.fromisoformat(SITE["certificate_until"])
+    return f"""<section class="sec"><div class="cert"><figure>{img(root, "kirloskar-certificate.webp", "Top part of the Kirloskar Powergen certificate naming R. M. H. Corporation Agencies as an Authorized Sales Dealer")}</figure>
+<div><h2>Certified by Kirloskar for generators</h2><p>Kirloskar Oil Engines names us as its Authorized Sales Dealer for generators from 2.8 kW to 1500 kVA. The certificate is valid up to {until.day} {until:%B %Y}.</p>{'<a class="more" href="pages/diesel-generators.html">See Kirloskar generators</a>' if not root else ""}</div></div></section>"""
 
 # ---------- Home ----------
 # Order: who we are, the brands, why choose us, reviews, every range with its groups, common jobs with a first choice, how buying works, then the shop.
@@ -167,6 +177,7 @@ f"""<section class="hero">{img("", "steel.webp", "Close view of a diesel engine"
 <section class="brands"><p>Authorised dealer for</p><ul>{"".join(f'<li>{img("", f"brand-{b.lower()}.webp", b, True)}</li>' for b, _ in MAKERS)}</ul></section>
 <section class="sec"><h2>Why choose us</h2><ul class="why">{why}</ul></section>
 {reviews}
+{certificate("")}
 <section class="sec"><div class="top-line"><h2>What we supply</h2><a class="more" href="pages/products.html">See all products</a></div><ul class="ranges">{ranges}</ul></section>
 <section class="sec"><h2>Common jobs, and where to start</h2><ul class="starts">{starts}</ul></section>
 <section class="sec"><h2>How buying from us works</h2><ol class="steps">{steps}</ol></section>
@@ -200,10 +211,10 @@ for s, c in CATS.items():
     terms = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in c["terms"])
     also = f'<p class="also">{e(c["also"])}</p>' if c.get("also") else ""
     if s == "diesel-generators":
-        also = '<p class="also">Need something small and quiet? See the <a href="honda-products.html#honda-generators">Honda petrol generators</a>, from 750 VA to 5.5 kVA.</p>'
+        also = '<p class="also">Need something small and quiet? See the <a href="honda-products.html#honda-generators">Honda petrol generators</a>, from 750 VA to 5.5 kVA.</p><p class="also">Need a bigger set? We are authorised for Kirloskar generators up to 1500 kVA. <a href="contact.html">Tell us your load</a>.</p>'
     page(f"pages/{s}.html", f"{c['title']} | {SITE['name']}", f"{c['intro']}",
 f"""<section class="head"><div><h1>{c["title"]}</h1><p class="lead">{e(c["intro"])}</p>{jump}</div>{big(c["image"])}</section>
-{groups}{also}
+{groups}{also}{certificate(R) if s == "diesel-generators" else ""}
 <section class="spec"><div><h2>Words worth knowing</h2><dl class="words">{terms}</dl></div>{ready(c)}</section>""", c["image"], cls="page")
 
 # ---------- Product pages ----------
@@ -238,8 +249,8 @@ f"""<section class="story"><h1>Supplying Tiruchirappalli since 1942</h1>
 # ---------- Contact, not found ----------
 page("pages/contact.html", f"Contact | {SITE['name']}", f"Call {SHOWN} or visit {', '.join(SITE['address'])}.",
 f"""<section class="reach"><div><h1>Tell us the job. We will help you choose.</h1><p class="lead">Call, message or come to the shop. Say what you need it for, and the model if you know it.</p>{whatsapp()}</div>
-<dl><div><dt>Phone</dt><dd><a href="{TEL}">{SHOWN}</a></dd></div>{f"<div><dt>Email</dt><dd>{MAIL}</dd></div>" if MAIL else ""}
-<div><dt>Shop</dt><dd>{"<br>".join(map(e, SITE["address"]))}<br><a class="more" href="{MAP}" target="_blank" rel="noopener">Get directions</a></dd></div><div><dt>Open</dt><dd>{"<br>".join(map(e, SITE["hours"]))}</dd></div></dl></section>""", cls="page")
+<dl><div><dt>Phone</dt><dd><a href="{TEL}">{SHOWN}</a><br><a href="tel:+91{SITE["landline"][1:].replace(" ", "")}">{SITE["landline"]}</a></dd></div>{f"<div><dt>Email</dt><dd>{MAIL}</dd></div>" if MAIL else ""}
+<div><dt>Shop</dt><dd>{"<br>".join(map(e, SITE["address"]))}<br><a class="more" href="{MAP}" target="_blank" rel="noopener">Get directions</a></dd></div><div><dt>Open</dt><dd>{"<br>".join(map(e, SITE["hours"]))}</dd></div><div><dt>GST number</dt><dd>{SITE["gstin"]}</dd></div></dl></section>""", cls="page")
 page("404.html", f"Page not found | {SITE['name']}", "This page could not be found.",
      '<section class="empty"><h1>That page has moved or never existed</h1><p class="lead">Look through all products, or ask us.</p><a class="btn" href="pages/products.html">See all products</a></section>', cls="page")
 f = OUT / "404.html"  # served from any address, so its links must start at the top

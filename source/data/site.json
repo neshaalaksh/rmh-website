@@ -4,7 +4,7 @@
   "phone": "9943049000",
   "phone_shown": "+91 99430 49000",
   "whatsapp": "9943049000",
-  "email": "",
+  "email": "rmhsince1942@gmail.com",
   "address": [
     "No 52, W Blvd Rd, Tharanallur",
     "Tiruchirappalli, Tamil Nadu 620002"
@@ -14,5 +14,8 @@
     "Monday to Saturday, 9:30 AM to 7:30 PM",
     "Closed on Sunday"
   ],
-  "hours_schema": "Mo-Sa 09:30-19:30"
+  "hours_schema": "Mo-Sa 09:30-19:30",
+  "landline": "0431 270 2092",
+  "gstin": "33AAAFR3488B1ZI",
+  "certificate_until": "2027-03-31"
 }
